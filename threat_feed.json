@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:18:54Z",
+  "updated": "2026-11-30T22:47:58Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,151 @@
     }
   ],
   "items": [
+    {
+      "id": "ICSA-26-288-02",
+      "source": "ICS",
+      "title": "Guangzhou Juan IoT Technology EseeCloud",
+      "vendor": "Guangzhou Juan IoT Technology Co., Ltd.",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 3,
+      "sectors": "Energy, Communications, Transportation Systems, Financial Services, Government Services and Facilities",
+      "summary": "Deployed: Worldwide. Vendor HQ: China.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "CN"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-106-02",
+      "source": "ICS",
+      "title": "Horner Automation Cscape and XL4, XL7 PLC",
+      "vendor": "Horner Automation",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "CRITICAL",
+      "cvss": 9.1,
+      "cves": 1,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-106-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-099-02",
+      "source": "ICS",
+      "title": "GPL Odorizers GPL750",
+      "vendor": "GPL Odorizers",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "HIGH",
+      "cvss": 8.6,
+      "cves": 1,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-099-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "HIGH",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "HIGH",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1215",
+      "source": "CCCS",
+      "title": "[Control systems] ABB security advisory (AV26-1215)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1215 Date: November 30, 2026 As of November 30, 2026, ABB is affected by a vulnerability in the following product: KNXnet/IP Interface IPS/S3.1.1 Prior to or equal to 1.0.494 The Cyber Centre encourages users and administrators to review the provided web links",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1213",
+      "source": "CCCS",
+      "title": "Dell security advisory (AV26-1213)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-30",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1213 Date: November 30, 2026 As of November 30, 2026, Dell is affected by vulnerabilities in the following products: Enterprise Sonic Distribution Prior to 4.6.1 Secure Connect Gateway Prior to 5.36.00.16 or later Secure Connect Gateway - Virtual Edition Prior",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-62840",
       "source": "MSRC",
@@ -123,25 +268,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-27",
-      "severity": "HIGH",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -487,44 +613,6 @@
       }
     },
     {
-      "id": "AV26-1206",
-      "source": "CCCS",
-      "title": "SolarWinds security advisory (AV26-1206)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1206 Date: November 25, 2026 As of November 24, 2026, SolarWinds is affected by vulnerabilities in the following products: Dameware Prior to or equal to 2026.3 Serv-U Prior to or equal to 2026.3 The Cyber Centre encourages users and administrators to review th",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1206",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1205",
-      "source": "CCCS",
-      "title": "Adobe security advisory (AV26-1205)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1205 Date: November 25, 2026 As of November 24, 2026, Adobe is affected by vulnerabilities in the following products: Adobe Experience Manager (AEM) Cloud Service (CS) Prior to or equal to 2026.11.29643 Adobe Experience Manager (AEM) 6.5 Prior to or equal to S",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1205",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1184",
       "source": "CCCS",
       "title": "Mitel security advisory (AV26-1184) – Update 1",
@@ -753,25 +841,6 @@
       "severity": "HIGH",
       "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details &nbsp;section o",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-23",
-      "severity": "HIGH",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -1025,75 +1094,6 @@
         "regions": [],
         "hq": [
           "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-23-222-04",
-      "source": "ICS",
-      "title": "Siemens Software Center",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "HIGH",
-      "cvss": 7.8,
-      "cves": 2,
-      "sectors": "Multiple",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-23-222-04",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-23-222-03",
-      "source": "ICS",
-      "title": "Siemens JT Open, JT Utilities, and Parasolid",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "HIGH",
-      "cvss": 7.8,
-      "cves": 2,
-      "sectors": "Multiple",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-23-222-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-23-143-01",
-      "source": "ICS",
-      "title": "Hitachi Energy's AFS65x, AFS67x, AFR67x and AFF66x Products",
-      "vendor": "Hitachi Energy",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 2,
-      "sectors": "Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Switzerland.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-23-143-01",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "CH"
         ],
         "basis": "Deployment areas"
       }
@@ -1424,13 +1424,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Using TLS to protect data",
+      "title": "Post-quantum updates to our TLS guidance",
       "vendor": "",
       "product": "",
       "date": "2026-10-15",
-      "severity": "GUIDANCE",
-      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
-      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+      "severity": "BLOG",
+      "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
+      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
       "geo": {
         "worldwide": false,
         "countries": [
