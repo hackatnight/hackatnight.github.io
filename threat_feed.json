@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:47:58Z",
+  "updated": "2026-12-01T11:24:51Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,44 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2023-35373",
+      "source": "MSRC",
+      "title": "Mono Authenticode Validation Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2022-35737",
+      "source": "MSRC",
+      "title": "MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
     {
       "id": "ICSA-26-288-02",
       "source": "ICS",
@@ -119,6 +157,42 @@
           "US"
         ],
         "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "CVE-2026-61500",
+      "source": "KEV",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "date": "2026-11-30",
+      "due": "2026-12-03",
+      "severity": "EXPLOITED",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-125160",
+      "source": "KEV",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "date": "2026-11-30",
+      "due": "2026-12-14",
+      "severity": "EXPLOITED",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
@@ -653,13 +727,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -672,13 +746,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -755,42 +829,6 @@
           "US"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CVE-2026-132224",
-      "source": "KEV",
-      "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "vendor": "Optimizely",
-      "product": "Web Experimentation",
-      "date": "2026-11-24",
-      "due": "2026-11-27",
-      "severity": "EXPLOITED",
-      "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-132165",
-      "source": "KEV",
-      "title": "Drupal Core Remote Code Execution Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "date": "2026-11-24",
-      "due": "2026-11-27",
-      "severity": "EXPLOITED",
-      "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on t",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
@@ -1213,25 +1251,6 @@
       }
     },
     {
-      "id": "CVE-2026-95932",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95932",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-95922",
       "source": "MSRC",
       "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
@@ -1241,25 +1260,6 @@
       "severity": "CVE",
       "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95922",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-88217",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Information Disclosure Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88217",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -1424,13 +1424,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Post-quantum updates to our TLS guidance",
+      "title": "Using TLS to protect data",
       "vendor": "",
       "product": "",
       "date": "2026-10-15",
-      "severity": "BLOG",
-      "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
-      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+      "severity": "GUIDANCE",
+      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
+      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
       "geo": {
         "worldwide": false,
         "countries": [
