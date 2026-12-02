@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:24:51Z",
+  "updated": "2026-12-02T09:16:29Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,114 @@
   ],
   "items": [
     {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "ICSMA-26-335-02",
+      "source": "ICS-MED",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "vendor": "OFFIS DCMTK",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "CRITICAL",
+      "cvss": 9.1,
+      "cves": 2,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSMA-26-335-01",
+      "source": "ICS-MED",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "vendor": "Innovar Healthcare, Nextgen Healthcare",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 3,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US",
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-335-01",
+      "source": "ICS",
+      "title": "WAGO OS Linux",
+      "vendor": "WAGO",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "HIGH",
+      "cvss": 8.8,
+      "cves": 2,
+      "sectors": "Chemical, Critical Manufacturing, Commercial Facilities, Energy, Transportation Systems, Water and Wastewater Systems",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
       "id": "CVE-2023-35373",
       "source": "MSRC",
       "title": "Mono Authenticode Validation Spoofing Vulnerability",
@@ -88,6 +196,101 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "HIGH",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "CRITICAL",
+      "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory&nb",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1218",
+      "source": "CCCS",
+      "title": "Apache Struts security advisory (AV26-1218)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1218 Date: December 1, 2026 As of November 30, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Struts Prior to or equal to 2.5.33 Prior to or equal to 6.12.0 Prior to or equal to 7.4.0 The Cyber Centre encourage",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1217",
+      "source": "CCCS",
+      "title": "Zyxel security advisory (AV26-1217)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1217 Date: December 1, 2026 As of December 1, 2026, Zyxel is affected by vulnerabilities in the following products: GS1200-10v3 firmware Prior to or equal to 1.00(ACPW.4)C0 GS1200-5HPv3 firmware Prior to or equal to 1.00(ACPU.4)C0 GS1200-5v3 firmware Prior to ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1216",
+      "source": "CCCS",
+      "title": "[Control systems] Codesys security advisory (AV26-1216)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-01",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1216 Date: December 1, 2026 As of November 30, 2026, Codesys is affected by vulnerabilities in the following products: CODESYS Control RTE (SL) Prior to 3.5.22.50 CODESYS Control RTE (for Beckhoff CX) SL Prior to 3.5.22.50 Linux/QNX platform adaptation layer M",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -205,25 +408,6 @@
       "severity": "HIGH",
       "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-30",
-      "severity": "HIGH",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -649,44 +833,6 @@
       }
     },
     {
-      "id": "AV26-1210",
-      "source": "CCCS",
-      "title": "GitLab security advisory (AV26-1210)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1210 Date: November 25, 2026 As of November 25, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.2 Prior to 19.5.9 Prior to 19.4.11 Prior to 19.3.10 Prior to 19.2.11 P",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1210",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1208",
-      "source": "CCCS",
-      "title": "[Control systems] Hitachi security advisory (AV26-1208)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1208 Date: November 25, 2026 As of November 24, 2026, Hitachi Energy is affected by a vulnerability in the following product: RTU500 series CMU firmware Prior to or equal to 13.9.1 Prior to or equal to 12.7.8 Prior to or equal to 13.5.4 Prior to or equal to 13",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1184",
       "source": "CCCS",
       "title": "Mitel security advisory (AV26-1184) – Update 1",
@@ -706,19 +852,19 @@
       }
     },
     {
-      "id": "AV26-1101",
-      "source": "CCCS",
-      "title": "Juniper Networks security advisory (AV26-1101) – Update 1",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
-      "date": "2026-11-25",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1101 Date: October 28, 2026 Updated: November 25, 2026 As of October 28, 2026, Juniper Networks is affected by vulnerabilities in the following products: Session Smart Conductor Prior to 7.0.5 Prior to 7.1.7 Prior to 7.2.3 Session Smart Router Prior to 7.0.5 P",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/juniper-networks-security-advisory-av26-1101",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
-          "CA"
+          "GB"
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
@@ -734,25 +880,6 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -841,25 +968,6 @@
       "severity": "HIGH",
       "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "CRITICAL",
-      "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory&nb",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -1057,75 +1165,6 @@
       "sectors": "Critical Manufacturing",
       "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-347-09",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-24-347-08",
-      "source": "ICS",
-      "title": "Siemens COMOS",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "MEDIUM",
-      "cvss": 5.5,
-      "cves": 2,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-347-08",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-24-347-03",
-      "source": "ICS",
-      "title": "Siemens RUGGEDCOM ROX II",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "HIGH",
-      "cvss": 8.8,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-347-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-24-347-01",
-      "source": "ICS",
-      "title": "Siemens CPCI85 Central Processing/Communication",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-11-18",
-      "severity": "MEDIUM",
-      "cvss": 4.6,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-347-01",
       "geo": {
         "worldwide": true,
         "countries": [],
@@ -1393,44 +1432,6 @@
       "severity": "CRITICAL",
       "summary": "Updated: The NCSC is encouraging UK organisations to take immediate action to mitigate a security issue affecting PHP (CVE-2026-109618 and CVE-2026-109619).",
       "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Introducing a new AI chapter in the NCSC research problem book",
-      "vendor": "",
-      "product": "",
-      "date": "2026-10-20",
-      "severity": "BLOG",
-      "summary": "A revolution is underway at the intersection of AI and cyber security.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Using TLS to protect data",
-      "vendor": "",
-      "product": "",
-      "date": "2026-10-15",
-      "severity": "GUIDANCE",
-      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
-      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
       "geo": {
         "worldwide": false,
         "countries": [
