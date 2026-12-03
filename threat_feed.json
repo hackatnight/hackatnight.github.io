@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:16:29Z",
+  "updated": "2026-12-03T11:52:23Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,215 @@
     }
   ],
   "items": [
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Cryptographic agility: part of your PQC migration",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "BLOG",
+      "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "HIGH",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-777",
+      "source": "CCCS",
+      "title": "Veeam security advisory (AV26-777) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 2, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicates",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1223",
+      "source": "CCCS",
+      "title": "Citrix security advisory (AV26-1223)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1223 Date: December 2, 2026 As of November 30, 2026, Citrix is affected by vulnerabilities in the following product: XenServer Version 8.4 Version 9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary u",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1222",
+      "source": "CCCS",
+      "title": "WatchGuard security advisory (AV26-1222)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1222 Date: December 2, 2026 As of December 2, 2026, WatchGuard is affected by a vulnerability in the following product: Endpoint Security Prior to 8.00.26.00013 The Cyber Centre encourages users and administrators to review the provided web links and apply any",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1221",
+      "source": "CCCS",
+      "title": "[Control systems] Advantech security advisory (AV26-1221)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1221 Date: December 2, 2026 As of December 2, 2026, Advantech is affected by a vulnerability in the following product: WISE-6610 Prior to v1.2.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updat",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1220",
+      "source": "CCCS",
+      "title": "HPE security advisory (AV26-1220)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1220 Date: December 2, 2026 As of December 1, 2026, Hewlett Packard Enterprise (HPE) is affected by vulnerabilities in the following product: Central On-Premises (COP) Prior to or equal to 2.5.8.12 The Cyber Centre encourages users and administrators to review",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1219",
+      "source": "CCCS",
+      "title": "Django security advisory (AV26-1219)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1219 Date: December 2, 2026 As of December 2, 2026, Django is affected by vulnerabilities in the following product: Django Prior to 5.2.20 Prior to 6.0.11 Prior to 6.1.4 The Cyber Centre encourages users and administrators to review the provided web link and a",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1214",
+      "source": "CCCS",
+      "title": "Red Hat security advisory (AV26-1214)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1214 Date: November 30, 2026 As of November 23, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Build of Keycloak All versions Red Hat Enterprise Linux 10 All versions Red Hat Enterprise Linux 6 All versions Red Hat Enterprise L",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -399,63 +608,6 @@
       }
     },
     {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-30",
-      "severity": "HIGH",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1215",
-      "source": "CCCS",
-      "title": "[Control systems] ABB security advisory (AV26-1215)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-30",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1215 Date: November 30, 2026 As of November 30, 2026, ABB is affected by a vulnerability in the following product: KNXnet/IP Interface IPS/S3.1.1 Prior to or equal to 1.0.494 The Cyber Centre encourages users and administrators to review the provided web links",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1213",
-      "source": "CCCS",
-      "title": "Dell security advisory (AV26-1213)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-30",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1213 Date: November 30, 2026 As of November 30, 2026, Dell is affected by vulnerabilities in the following products: Enterprise Sonic Distribution Prior to 4.6.1 Secure Connect Gateway Prior to 5.36.00.16 or later Secure Connect Gateway - Virtual Edition Prior",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "CVE-2026-62840",
       "source": "MSRC",
       "title": "Linux Kernel Elevation of Privilege Vulnerability",
@@ -526,82 +678,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "AV26-1212",
-      "source": "CCCS",
-      "title": "Mitel security advisory (AV26-1212)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-27",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1212 Date: November 27, 2026 As of November 27, 2026, Mitel is affected by a vulnerability in the following products: OpenScape 4000 Prior to V11 R2.14 OpenScape 4000 Manager Prior to V11 R2.14 The Cyber Centre encourages users and administrators to review the",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1209",
-      "source": "CCCS",
-      "title": "Drupal security advisory (AV26-1209) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-27",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1209 Date: November 25, 2026 Updated: November 27, 2026 As of November 25, 2026, Drupal is affected by a vulnerability in the following product: Drupal core Prior to 10.6.23 Prior to 11.3.23 Prior to 11.4.14 Drupal indicates that CVE-2026-136716 is exploited i",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1207",
-      "source": "CCCS",
-      "title": "GeoServer security advisory (AV26-1207) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-27",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1207 Date: November 25, 2026 Update: November 27, 2026 As of November 23 2026, GeoServer is affected by vulnerabilities in the following product: GeoServer – versions prior to 2.27.7 GeoServer – versions prior to 2.28.6 GeoServer – versions prior to 3.0.2 Open",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/geoserver-security-advisory-av26-1207",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1211",
-      "source": "CCCS",
-      "title": "PostgreSQL security advisory (AV26-1211)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-26",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1211 Date: November 26, 2026 As of November 25, 2026, PostgreSQL is affected by vulnerabilities in the following product: psqlODBC Prior to or equal to 18.00.0006 The Cyber Centre encourages users and administrators to review the provided web links and apply a",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1211",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -833,19 +909,19 @@
       }
     },
     {
-      "id": "AV26-1184",
-      "source": "CCCS",
-      "title": "Mitel security advisory (AV26-1184) – Update 1",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
-      "date": "2026-11-25",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1184 Date: November 19, 2026 Updated: November 25, 2026 As of November 19, 2026, Mitel is affected by vulnerabilities in the following product: MiCollab Prior to or equal to 10.3 (10.3.0.18) Update 1 On November 25, 2026, Cybersecurity and Infrastructure Secur",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1184",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
-          "CA"
+          "GB"
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
@@ -861,25 +937,6 @@
       "severity": "BLOG",
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1368,25 +1425,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-03",
-      "severity": "NEWS",
-      "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
-      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "Artificial intelligence and cyber intrusion",
       "vendor": "",
       "product": "",
@@ -1394,44 +1432,6 @@
       "severity": "REPORT",
       "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
       "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "From industry concern to practical action: the value of working with regulators",
-      "vendor": "",
-      "product": "",
-      "date": "2026-10-27",
-      "severity": "BLOG",
-      "summary": "How industry, the NCSC and the FCA worked together to help organisations share information while protecting market integrity",
-      "url": "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Critical security issue affecting PHP",
-      "vendor": "",
-      "product": "",
-      "date": "2026-10-21",
-      "severity": "CRITICAL",
-      "summary": "Updated: The NCSC is encouraging UK organisations to take immediate action to mitigate a security issue affecting PHP (CVE-2026-109618 and CVE-2026-109619).",
-      "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
       "geo": {
         "worldwide": false,
         "countries": [
