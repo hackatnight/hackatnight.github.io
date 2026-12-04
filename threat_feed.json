@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:17:37Z",
+  "updated": "2026-12-04T23:25:23Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,119 @@
   ],
   "items": [
     {
+      "id": "CVE-2026-80326",
+      "source": "KEV",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date": "2026-12-04",
+      "due": "2026-12-07",
+      "severity": "EXPLOITED",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over t",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-80325",
+      "source": "KEV",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date": "2026-12-04",
+      "due": "2026-12-07",
+      "severity": "EXPLOITED",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the ap",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-139934",
+      "source": "KEV",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "date": "2026-12-04",
+      "due": "2026-12-07",
+      "severity": "EXPLOITED",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "INFO",
+      "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered.&nbsp; A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "HIGH",
+      "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details section of this",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1232",
+      "source": "CCCS",
+      "title": "Microsoft security advisory (AV26-1232)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1232 Date: December 4, 2026 As of December 4, 2026, Microsoft is affected by a vulnerability in the following product: Azure API Management (APIM) On December 4, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-139934 their Known Ex",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
       "id": "AV26-1231",
       "source": "CCCS",
       "title": "Google security advisory (AV26-1231)",
@@ -81,6 +194,25 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-1230 Date: December 4, 2026 As of December 3, 2026, Acronis is affected by vulnerabilities in the following products: Acronis Backup plugin for cPanel &amp; WHM (Linux) Prior to 1.9.3.1031 Version 1.9.4 Acronis Backup extension for Plesk (Linux) Prior to 1.8.1",
       "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1224",
+      "source": "CCCS",
+      "title": "JetBrains security advisory (AV26-1224) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1224 Date: December 3, 2026 Updated: December 4, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 Update 1 Open-source reporting indicates that CVE-2026",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -356,25 +488,6 @@
       }
     },
     {
-      "id": "AV26-1224",
-      "source": "CCCS",
-      "title": "JetBrains security advisory (AV26-1224)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1224 Date: December 3, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
@@ -441,25 +554,6 @@
       "severity": "ADVISORY",
       "summary": "Serial number: AV26-1223 Date: December 2, 2026 As of November 30, 2026, Citrix is affected by vulnerabilities in the following product: XenServer Version 8.4 Version 9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary u",
       "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1214",
-      "source": "CCCS",
-      "title": "Red Hat security advisory (AV26-1214)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1214 Date: November 30, 2026 As of November 23, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Build of Keycloak All versions Red Hat Enterprise Linux 10 All versions Red Hat Enterprise Linux 6 All versions Red Hat Enterprise L",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -931,79 +1025,6 @@
       }
     },
     {
-      "id": "CVE-2026-103406",
-      "source": "KEV",
-      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-      "vendor": "Hewlett Packard Enterprise (HPE)",
-      "product": "Juniper Session Smart Conductor and Session Smart Router",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2025-41450",
-      "source": "KEV",
-      "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date": "2026-11-25",
-      "due": "2026-12-09",
-      "severity": "EXPLOITED",
-      "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2023-25915",
-      "source": "KEV",
-      "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "INFO",
-      "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broke",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
@@ -1127,25 +1148,6 @@
           "US"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "HIGH",
-      "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details &nbsp;section o",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
