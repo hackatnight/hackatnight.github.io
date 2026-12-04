@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:28:33Z",
+  "updated": "2026-12-04T16:17:37Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,44 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1231",
+      "source": "CCCS",
+      "title": "Google security advisory (AV26-1231)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1231 Date: December 4, 2026 As of December 1, 2026, Google is affected by a vulnerability in the following product: Stable Channel Chrome for Desktop Versions prior to 158.0.8127.107/.108 (Windows/Mac), and 158.0.8127.107 (Linux) The Cyber Centre encourages us",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1230",
+      "source": "CCCS",
+      "title": "Acronis security advisory (AV26-1230)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-04",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1230 Date: December 4, 2026 As of December 3, 2026, Acronis is affected by vulnerabilities in the following products: Acronis Backup plugin for cPanel &amp; WHM (Linux) Prior to 1.9.3.1031 Version 1.9.4 Acronis Backup extension for Plesk (Linux) Prior to 1.8.1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -394,25 +432,6 @@
       }
     },
     {
-      "id": "AV26-777",
-      "source": "CCCS",
-      "title": "Veeam security advisory (AV26-777) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 2, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicates",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1223",
       "source": "CCCS",
       "title": "Citrix security advisory (AV26-1223)",
@@ -422,25 +441,6 @@
       "severity": "ADVISORY",
       "summary": "Serial number: AV26-1223 Date: December 2, 2026 As of November 30, 2026, Citrix is affected by vulnerabilities in the following product: XenServer Version 8.4 Version 9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary u",
       "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1222",
-      "source": "CCCS",
-      "title": "WatchGuard security advisory (AV26-1222)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1222 Date: December 2, 2026 As of December 2, 2026, WatchGuard is affected by a vulnerability in the following product: Endpoint Security Prior to 8.00.26.00013 The Cyber Centre encourages users and administrators to review the provided web links and apply any",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1025,13 +1025,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1044,13 +1044,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1425,13 +1425,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Artificial intelligence and cyber intrusion",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
       "vendor": "",
       "product": "",
       "date": "2026-11-03",
-      "severity": "REPORT",
-      "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
-      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "severity": "NEWS",
+      "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
+      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
       "geo": {
         "worldwide": false,
         "countries": [
