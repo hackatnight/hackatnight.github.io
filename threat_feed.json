@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:52:23Z",
+  "updated": "2026-12-04T07:28:33Z",
   "sources": [
     {
       "id": "KEV",
@@ -72,19 +72,265 @@
       }
     },
     {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "id": "CVE-2026-87887",
+      "source": "KEV",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "date": "2026-12-03",
+      "due": "2026-12-17",
+      "severity": "EXPLOITED",
+      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-69515",
+      "source": "MSRC",
+      "title": "Azure Portal Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "CVE",
+      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-139934",
+      "source": "MSRC",
+      "title": "Azure API Management Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "CVE",
+      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-133300",
+      "source": "MSRC",
+      "title": "Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "CVE",
+      "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-118743",
+      "source": "MSRC",
+      "title": "Microsoft Copilot Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "CVE",
+      "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "HIGH",
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "HIGH",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "HIGH",
+      "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP reques",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1229",
+      "source": "CCCS",
+      "title": "TeamViewer security advisory (AV26-1229)",
       "vendor": "",
       "product": "",
-      "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "date": "2026-12-03",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1229 Date: December 3, 2026 As of December 3, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Windows, Linux, macOS) Prior to 15.84 TeamViewer Full Host (Windows, Linux, macOS) Prior to 15.84 TeamViewer Portab",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
       "geo": {
         "worldwide": false,
         "countries": [
-          "GB"
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1228",
+      "source": "CCCS",
+      "title": "Fortra security advisory (AV26-1228)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary upd",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1227",
+      "source": "CCCS",
+      "title": "Mitel security advisory (AV26-1227)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1227 Date: December 3, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equal to R2.1.0.9-2 Mitel indic",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1226",
+      "source": "CCCS",
+      "title": "vBulletin security advisory (AV26-1226)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1226 Date: December 3, 2026 As of December 2, 2026, vBulletin is affected by a vulnerability in the following product: vBulletin Prior to 6.2.2 Patch Level 1 Prior to 6.2.3 Patch Level 1 Prior to 6.2.4 Patch Level 1 The Cyber Centre encourages users and admini",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1225",
+      "source": "CCCS",
+      "title": "OpenText security advisory (AV26-1225)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1225 Date: December 3, 2026 As of December 3, 2026, OpenText is affected by a vulnerability in the following product: Operations Agent Version OA 12.30 Prior to CHF_OA_251126 The Cyber Centre encourages users and administrators to review the provided web link ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1224",
+      "source": "CCCS",
+      "title": "JetBrains security advisory (AV26-1224)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-03",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1224 Date: December 3, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
@@ -100,6 +346,25 @@
       "severity": "NEWS",
       "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
       "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-02",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -186,63 +451,6 @@
       }
     },
     {
-      "id": "AV26-1221",
-      "source": "CCCS",
-      "title": "[Control systems] Advantech security advisory (AV26-1221)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1221 Date: December 2, 2026 As of December 2, 2026, Advantech is affected by a vulnerability in the following product: WISE-6610 Prior to v1.2.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updat",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1220",
-      "source": "CCCS",
-      "title": "HPE security advisory (AV26-1220)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1220 Date: December 2, 2026 As of December 1, 2026, Hewlett Packard Enterprise (HPE) is affected by vulnerabilities in the following product: Central On-Premises (COP) Prior to or equal to 2.5.8.12 The Cyber Centre encourages users and administrators to review",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1219",
-      "source": "CCCS",
-      "title": "Django security advisory (AV26-1219)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1219 Date: December 2, 2026 As of December 2, 2026, Django is affected by vulnerabilities in the following product: Django Prior to 5.2.20 Prior to 6.0.11 Prior to 6.1.4 The Cyber Centre encourages users and administrators to review the provided web link and a",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1214",
       "source": "CCCS",
       "title": "Red Hat security advisory (AV26-1214)",
@@ -264,13 +472,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -283,13 +491,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -410,25 +618,6 @@
     {
       "id": "CISCO",
       "source": "CISCO",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "HIGH",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
       "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
       "vendor": "Cisco",
       "product": "",
@@ -443,63 +632,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1218",
-      "source": "CCCS",
-      "title": "Apache Struts security advisory (AV26-1218)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1218 Date: December 1, 2026 As of November 30, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Struts Prior to or equal to 2.5.33 Prior to or equal to 6.12.0 Prior to or equal to 7.4.0 The Cyber Centre encourage",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1217",
-      "source": "CCCS",
-      "title": "Zyxel security advisory (AV26-1217)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1217 Date: December 1, 2026 As of December 1, 2026, Zyxel is affected by vulnerabilities in the following products: GS1200-10v3 firmware Prior to or equal to 1.00(ACPW.4)C0 GS1200-5HPv3 firmware Prior to or equal to 1.00(ACPU.4)C0 GS1200-5v3 firmware Prior to ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1216",
-      "source": "CCCS",
-      "title": "[Control systems] Codesys security advisory (AV26-1216)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1216 Date: December 1, 2026 As of November 30, 2026, Codesys is affected by vulnerabilities in the following products: CODESYS Control RTE (SL) Prior to 3.5.22.50 CODESYS Control RTE (for Beckhoff CX) SL Prior to 3.5.22.50 Linux/QNX platform adaptation layer M",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -853,24 +985,6 @@
       }
     },
     {
-      "id": "CVE-2023-25914",
-      "source": "KEV",
-      "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
@@ -1013,25 +1127,6 @@
           "US"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "HIGH",
-      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -1252,82 +1347,6 @@
       }
     },
     {
-      "id": "CVE-2026-96150",
-      "source": "MSRC",
-      "title": "Microsoft Windows Codecs Library Information Disclosure Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96150",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-96144",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Information Disclosure Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96144",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-96126",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96126",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-95953",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95953",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-95942",
       "source": "MSRC",
       "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
@@ -1401,25 +1420,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Identity Services Engine Authorization Bypass Vulnerabilities",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-10",
-      "severity": "MEDIUM",
-      "summary": "Multiple vulnerabilities in the web-based management interface of Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) could allow an authenticated, remote attacker to modify parts of the configuration on an affected device. These vulnerabilitie",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-auth-bypass-1-MxcTNgwx",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
