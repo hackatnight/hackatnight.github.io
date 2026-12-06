@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:54:56Z",
+  "updated": "2026-12-06T11:14:43Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,120 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-21413",
+      "source": "MSRC",
+      "title": "Raw Image Extension Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-111497",
+      "source": "MSRC",
+      "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2024-21907",
+      "source": "MSRC",
+      "title": "VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2024-21626",
+      "source": "MSRC",
+      "title": "GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2023-50387",
+      "source": "MSRC",
+      "title": "MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2021-24112",
+      "source": "MSRC",
+      "title": ".NET Core Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-06",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
     {
       "id": "CVE-2026-80326",
       "source": "KEV",
@@ -672,44 +786,6 @@
       }
     },
     {
-      "id": "CVE-2023-35373",
-      "source": "MSRC",
-      "title": "Mono Authenticode Validation Spoofing Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2022-35737",
-      "source": "MSRC",
-      "title": "MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
@@ -831,25 +907,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-62840",
-      "source": "MSRC",
-      "title": "Linux Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-27",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -1242,25 +1299,6 @@
       }
     },
     {
-      "id": "CVE-2026-111497",
-      "source": "MSRC",
-      "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-19",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "ICSA-25-079-02",
       "source": "ICS",
       "title": "Schneider Electric Enerlin'X IFE and eIFE",
@@ -1346,44 +1384,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-95942",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95942",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-95922",
-      "source": "MSRC",
-      "title": "Windows Graphics Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "CVE",
-      "summary": "Added Microsoft Office software to the Security Updates table. Customers that are running supported version of Microsoft Office are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95922",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
