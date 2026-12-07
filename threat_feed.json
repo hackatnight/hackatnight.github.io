@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:07:47Z",
+  "updated": "2026-12-07T23:56:02Z",
   "sources": [
     {
       "id": "KEV",
@@ -126,6 +126,101 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1236",
+      "source": "CCCS",
+      "title": "Microsoft security advisory (AV26-1236)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1236 Date: December 7, 2026 As of December 6, 2026, Microsoft is affected by a vulnerability in the following product: Microsoft Exchange Server Subscription Edition RTM On December 7, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-202",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1235",
+      "source": "CCCS",
+      "title": "Red Hat security advisory (AV26-1235)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1235 Date: December 7, 2026 As of December 4, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Enterprise Linux 10 / 8 / 9 All versions Red Hat Hardened Images All versions Red Hat OpenShift Container Platform 4 / 5 All versions ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1234",
+      "source": "CCCS",
+      "title": "Apache security advisory (AV26-1234)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1234 Date: December 7, 2026 As of December 4, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Polaris Prior to or equal to 1.9.0 The Cyber Centre encourages users and administrators to review the provided web li",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1233",
+      "source": "CCCS",
+      "title": "Dell security advisory (AV26-1233)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1233 Date: December 7, 2026 As of December 5, 2026, Dell is affected by vulnerabilities in the following product: Secure Connect Gateway&nbsp;- Virtual Edition Prior to 5.36.00.16 The Cyber Centre encourages users and administrators to review the provided web ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1166",
+      "source": "CCCS",
+      "title": "Atlassian security advisory (AV26-1166) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1166 Date: November 17, 2026 Update: December 7, 2026 As of November 17, 2026, Atlassian is affected by a vulnerability in the following products: Bamboo Data Center and Server Versions prior to 10.2.26 Versions prior to 12.1.13 Versions prior to 13.0.1 Bitbuc",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -526,76 +621,19 @@
       }
     },
     {
-      "id": "AV26-1228",
-      "source": "CCCS",
-      "title": "Fortra security advisory (AV26-1228)",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
-      "date": "2026-12-03",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary upd",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+      "date": "2026-12-02",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1227",
-      "source": "CCCS",
-      "title": "Mitel security advisory (AV26-1227)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1227 Date: December 3, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equal to R2.1.0.9-2 Mitel indic",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1226",
-      "source": "CCCS",
-      "title": "vBulletin security advisory (AV26-1226)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1226 Date: December 3, 2026 As of December 2, 2026, vBulletin is affected by a vulnerability in the following product: vBulletin Prior to 6.2.2 Patch Level 1 Prior to 6.2.3 Patch Level 1 Prior to 6.2.4 Patch Level 1 The Cyber Centre encourages users and admini",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1225",
-      "source": "CCCS",
-      "title": "OpenText security advisory (AV26-1225)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1225 Date: December 3, 2026 As of December 3, 2026, OpenText is affected by a vulnerability in the following product: Operations Agent Version OA 12.30 Prior to CHF_OA_251126 The Cyber Centre encourages users and administrators to review the provided web link ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
+          "GB"
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
@@ -611,25 +649,6 @@
       "severity": "BLOG",
       "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -659,19 +678,19 @@
       }
     },
     {
-      "id": "AV26-1223",
-      "source": "CCCS",
-      "title": "Citrix security advisory (AV26-1223)",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-12-02",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1223 Date: December 2, 2026 As of November 30, 2026, Citrix is affected by vulnerabilities in the following product: XenServer Version 8.4 Version 9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary u",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
+      "date": "2026-12-01",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
-          "CA"
+          "GB"
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
@@ -687,25 +706,6 @@
       "severity": "NEWS",
       "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1103,13 +1103,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1122,13 +1122,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
