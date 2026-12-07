@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:23:10Z",
+  "updated": "2026-12-07T10:07:47Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,82 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2024-39684",
+      "source": "MSRC",
+      "title": "Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2024-38517",
+      "source": "MSRC",
+      "title": "Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2023-44487",
+      "source": "MSRC",
+      "title": "MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2023-0464",
+      "source": "MSRC",
+      "title": "OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-07",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
     {
       "id": "CVE-2026-21413",
       "source": "MSRC",
@@ -371,82 +447,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-69515",
-      "source": "MSRC",
-      "title": "Azure Portal Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "CVE",
-      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-139934",
-      "source": "MSRC",
-      "title": "Azure API Management Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "CVE",
-      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-133300",
-      "source": "MSRC",
-      "title": "Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "CVE",
-      "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-118743",
-      "source": "MSRC",
-      "title": "Microsoft Copilot Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "CVE",
-      "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
