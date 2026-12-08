@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:56:02Z",
+  "updated": "2026-12-08T09:21:19Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,45 @@
     }
   ],
   "items": [
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-08",
+      "severity": "BLOG",
+      "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CVE-2026-145693",
+      "source": "KEV",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "date": "2026-12-07",
+      "due": "2026-12-10",
+      "severity": "EXPLOITED",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
     {
       "id": "CVE-2024-39684",
       "source": "MSRC",
@@ -623,13 +662,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -642,13 +681,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -680,13 +719,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -699,13 +738,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1062,26 +1101,6 @@
       }
     },
     {
-      "id": "CVE-2026-133275",
-      "source": "KEV",
-      "title": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
@@ -1103,13 +1122,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1122,13 +1141,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1415,25 +1434,6 @@
       "severity": "NEWS",
       "summary": "New NCSC Cyber Adversary Simulation scheme will help critical organisations strengthen their resilience through rigorous, real-world testing by trusted providers.",
       "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-03",
-      "severity": "NEWS",
-      "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
-      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
       "geo": {
         "worldwide": false,
         "countries": [
