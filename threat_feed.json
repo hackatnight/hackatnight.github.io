@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:01:34Z",
+  "updated": "2026-12-09T21:28:55Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,253 @@
     }
   ],
   "items": [
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "NEWS",
+      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "HIGH",
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "CRITICAL",
+      "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is ",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1252",
+      "source": "CCCS",
+      "title": "Grafana security advisory (AV26-1252)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1252 Date: December 9, 2026 As of December 9, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 Grafana OSS Prior to 12",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1251",
+      "source": "CCCS",
+      "title": "Fortra security advisory (AV26-1251)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1251 Date: December 9, 2026 As of December 8, 2026, Fortra is affected by vulnerabilities in the following product: DCS for Windows Prior to 7.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updat",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1250",
+      "source": "CCCS",
+      "title": "Cisco security advisory (AV26-1250)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1250 Date: December 9, 2026 As of December 9, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Email Multiple versions On December 9, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to their ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1249",
+      "source": "CCCS",
+      "title": "F5 security advisory (AV26-1249)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1249 Date: December 9, 2026 As of December 9, 2026, F5 is affected by vulnerabilities in the following products: BIG-IP Prior to 21.1.0.4.0.48.3-EHF BIG-IP APM Multiple versions NGINX Gateway Fabric Prior to 2.9.2 F5 AI Guardrails and Red Team Prior to 10.160.",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1248",
+      "source": "CCCS",
+      "title": "Adobe security advisory (AV26-1248)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1248 Date: December 9, 2026 As of December 8, 2026, Adobe is affected by vulnerabilities in the following product: Adobe ColdFusion 2025 Prior to or equal to 2025.14 Adobe ColdFusion 2023 Prior to or equal to 2023.26 Adobe Experience Manager (AEM) Cloud Servic",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1247",
+      "source": "CCCS",
+      "title": "Erlang security advisory (AV26-1247)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1247 Date: December 9, 2026 As of December 9, 2026, Erlang is affected by vulnerabilities in the following product: OTP Multiple versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as th",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1246",
+      "source": "CCCS",
+      "title": "Google security advisory (AV26-1246)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1246 Date: December 9, 2026 As of December 8, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.58/59 (Windows/Mac), and 159.0.8154.58 (Linux) The Cyber Centre encourages users and admin",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1245",
+      "source": "CCCS",
+      "title": "MongoDB security advisory (AV26-1245)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review th",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1244",
+      "source": "CCCS",
+      "title": "WatchGuard security advisory (AV26-1244)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users a",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1243",
+      "source": "CCCS",
+      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 9, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -631,139 +878,6 @@
       }
     },
     {
-      "id": "AV26-1243",
-      "source": "CCCS",
-      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1243 Date: December 8, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure Functions Azure Portal Az",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1242",
-      "source": "CCCS",
-      "title": "Ivanti security advisory (AV26-1242)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1242 Date: December 8, 2026 As of December 8, 2026, Ivanti is affected by vulnerabilities in the following products: IT Service Management Prior to 2026.3.1.3 Ivanti IT Service Management (On-Prem) Prior to 2025.3 Nov 2026 Security Patch Prior to 2025.4 Nov 20",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1241",
-      "source": "CCCS",
-      "title": "Qualcomm security advisory (AV26-1241)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1241 Date: December 8, 2026 As of December 8, 2026, Qualcomm published a security bulletin to address vulnerabilities affecting Qualcomm products. The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary upda",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1240",
-      "source": "CCCS",
-      "title": "Android security advisory – December 2026 monthly rollup (AV26-1240)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1240 Date: December 8, 2026 As of December 7, 2026, Android published a security bulletin to address vulnerabilities affecting Android devices. The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1239",
-      "source": "CCCS",
-      "title": "SAP security advisory – December 2026 monthly rollup (AV26-1239)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1239 Date: December 8, 2026 As of December 8, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP Commerce Cloud (yForms) Version COM_CLOUD 2211-JDK21 SAP BTP, Kyma Runtime (API Gateway) Versions prior to or equal to 3.12.1 S4CRM Version",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1238",
-      "source": "CCCS",
-      "title": "[Control systems] Hitachi security advisory (AV26-1238)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1238 Date: December 8, 2026 As of December 8, 2026, Hitachi is affected by vulnerabilities in the following products: HiRDB Developer's Suite Version 10 Prior to 10-12-01 HiRDB Developer's Suite Version 9 Prior to 09-66-22 HiRDB Server Version 10 Prior to 10-1",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1237",
-      "source": "CCCS",
-      "title": "TeamViewer security advisory (AV26-1237)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1237 Date: December 8, 2026 As of December 7, 2026, TeamViewer is affected by a vulnerability in the following products: TeamViewer Full Client (Windows, Linux, macOS) Prior to version 15.84.7 TeamViewer Host (Windows, Linux, macOS) Prior to version 15.84.7 Te",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "CVE-2026-145693",
       "source": "KEV",
       "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -781,63 +895,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "AV26-1236",
-      "source": "CCCS",
-      "title": "Microsoft security advisory (AV26-1236)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-07",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1236 Date: December 7, 2026 As of December 6, 2026, Microsoft is affected by a vulnerability in the following product: Microsoft Exchange Server Subscription Edition RTM On December 7, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-202",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1235",
-      "source": "CCCS",
-      "title": "Red Hat security advisory (AV26-1235)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-07",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1235 Date: December 7, 2026 As of December 4, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Enterprise Linux 10 / 8 / 9 All versions Red Hat Hardened Images All versions Red Hat OpenShift Container Platform 4 / 5 All versions ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1234",
-      "source": "CCCS",
-      "title": "Apache security advisory (AV26-1234)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-07",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1234 Date: December 7, 2026 As of December 4, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Polaris Prior to or equal to 1.9.0 The Cyber Centre encourages users and administrators to review the provided web li",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -974,25 +1031,6 @@
     {
       "id": "CISCO",
       "source": "CISCO",
-      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "HIGH",
-      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
       "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
       "vendor": "Cisco",
       "product": "",
@@ -1069,13 +1107,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1088,13 +1126,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1333,13 +1371,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1352,13 +1390,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1397,44 +1435,6 @@
       "severity": "BLOG",
       "summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.",
       "url": "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco BroadWorks Out-of-Band Blind XML External Entity Injection Vulnerability",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-13",
-      "severity": "HIGH",
-      "summary": "A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.&nbsp; This vulnerability exists because XML entries are improperly parsed due to ex",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "NCSC scheme will help critical organisations test their cyber defences",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-11",
-      "severity": "NEWS",
-      "summary": "New NCSC Cyber Adversary Simulation scheme will help critical organisations strengthen their resilience through rigorous, real-world testing by trusted providers.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
       "geo": {
         "worldwide": false,
         "countries": [
