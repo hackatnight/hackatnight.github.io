@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:28:55Z",
+  "updated": "2026-12-10T09:54:15Z",
   "sources": [
     {
       "id": "KEV",
@@ -69,6 +69,143 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CVE-2026-52910",
+      "source": "KEV",
+      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "date": "2026-12-09",
+      "due": "2026-12-12",
+      "severity": "EXPLOITED",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may e",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-23871",
+      "source": "KEV",
+      "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "date": "2026-12-09",
+      "due": "2026-12-23",
+      "severity": "EXPLOITED",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displaye",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-145717",
+      "source": "KEV",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "date": "2026-12-09",
+      "due": "2026-12-12",
+      "severity": "EXPLOITED",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted reques",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-144435",
+      "source": "KEV",
+      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "date": "2026-12-09",
+      "due": "2026-12-23",
+      "severity": "EXPLOITED",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system t",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-142748",
+      "source": "KEV",
+      "title": "Microsoft .NET Framework Code Injection Vulnerability",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "date": "2026-12-09",
+      "due": "2026-12-12",
+      "severity": "EXPLOITED",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-131530",
+      "source": "KEV",
+      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "date": "2026-12-09",
+      "due": "2026-12-12",
+      "severity": "EXPLOITED",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitra",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-122215",
+      "source": "MSRC",
+      "title": "Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-09",
+      "severity": "CVE",
+      "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -669,25 +806,6 @@
       }
     },
     {
-      "id": "CVE-2026-85944",
-      "source": "MSRC",
-      "title": "Windows Maps Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-85937",
       "source": "MSRC",
       "title": "Windows Maps Elevation of Privilege Vulnerability",
@@ -1231,122 +1349,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-120705",
-      "source": "KEV",
-      "title": "OSGeo GeoServer XML Injection Vulnerability",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "date": "2026-11-27",
-      "due": "2026-11-30",
-      "severity": "EXPLOITED",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeat",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-133469",
-      "source": "KEV",
-      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "vendor": "Vates",
-      "product": "Xen Orchestra",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty J",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-133324",
-      "source": "KEV",
-      "title": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-133323",
-      "source": "KEV",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-133311",
-      "source": "KEV",
-      "title": "Mitel MiCollab Weak Authentication Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-11-25",
-      "due": "2026-12-09",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-133303",
-      "source": "KEV",
-      "title": "Mitel MiCollab XML Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-11-25",
-      "due": "2026-11-28",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
       }
     },
     {
