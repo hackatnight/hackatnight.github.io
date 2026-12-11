@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:59:12Z",
+  "updated": "2026-12-11T19:06:21Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,63 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2023-50387",
+      "source": "MSRC",
+      "title": "MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1261",
+      "source": "CCCS",
+      "title": "MongoDB security advisory (AV26-1261)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1261 Date: December&nbsp;11, 2026 As of December&nbsp;10, 2026, MongoDB is affected by a vulnerability in the following product: Python Driver Prior to or equal to&nbsp;4.20.2 The Cyber Centre encourages users and administrators to review the provided web link",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1260",
+      "source": "CCCS",
+      "title": "Microsoft security advisory (AV26-1260) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1260 Date: December 10, 2026 Updated: December 11, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Ve",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "AL26-031",
       "source": "CCCS",
@@ -418,25 +475,6 @@
       }
     },
     {
-      "id": "CVE-2026-132570",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-132569",
       "source": "MSRC",
       "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
@@ -591,25 +629,6 @@
       }
     },
     {
-      "id": "AV26-1260",
-      "source": "CCCS",
-      "title": "Microsoft security advisory (AV26-1260)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1260 Date: December 10, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Version 21H2 Prior to 10.0.19",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1259",
       "source": "CCCS",
       "title": "SolarWinds security advisory (AV26-1259)",
@@ -695,25 +714,6 @@
       "severity": "ADVISORY",
       "summary": "Serial number: AV26-1255 Date: December 10, 2026 As of June 8, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache HTTP Server Prior to or equal to 2.4.72 The Cyber Centre encourages users and administrators to review the provided web ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1254",
-      "source": "CCCS",
-      "title": "GitLab security advisory (AV26-1254)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1254 Date: December 10, 2026 As of December 9, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.3 Prior to 19.5.10 Prior to 19.4.12 The Cyber Centre encourages users a",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1285,13 +1285,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1304,13 +1304,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
