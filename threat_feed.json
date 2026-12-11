@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:54:15Z",
+  "updated": "2026-12-11T02:59:12Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,715 @@
     }
   ],
   "items": [
+    {
+      "id": "AL26-031",
+      "source": "CCCS",
+      "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "EXPLOITED",
+      "summary": "Number: AL26-031 Date: December 10, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigati",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "ICSMA-26-344-01",
+      "source": "ICS-MED",
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "vendor": "Mindray",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "HIGH",
+      "cvss": 7.5,
+      "cves": 3,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: China.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "CN"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSMA-26-335-02",
+      "source": "ICS-MED",
+      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "vendor": "OFFIS DCMTK",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.1,
+      "cves": 2,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSMA-26-335-01",
+      "source": "ICS-MED",
+      "title": "Nextgen Healthcare Mirth Connect (Update A)",
+      "vendor": "Innovar Healthcare, Nextgen Healthcare",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 3,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US",
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-06",
+      "source": "ICS",
+      "title": "Systerel S2OPC",
+      "vendor": "Systerel",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "cvss": 6.5,
+      "cves": 1,
+      "sectors": "Critical Manufacturing, Energy, Transportation Systems",
+      "summary": "Deployed: Europe, North America. Vendor HQ: France.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "geo": {
+        "worldwide": false,
+        "countries": [],
+        "regions": [
+          "NA",
+          "EU"
+        ],
+        "hq": [
+          "FR"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-05",
+      "source": "ICS",
+      "title": "Sunhillo Sureline",
+      "vendor": "Sunhillo",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 6,
+      "sectors": "Transportation Systems",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-04",
+      "source": "ICS",
+      "title": "Sungrow Logger1000A",
+      "vendor": "Sungrow",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.9,
+      "cves": 4,
+      "sectors": "Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: China.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "CN"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-03",
+      "source": "ICS",
+      "title": "Dynon SkyView HDX EFIS",
+      "vendor": "Dynon",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.3,
+      "cves": 4,
+      "sectors": "Transportation Systems",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-02",
+      "source": "ICS",
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "vendor": "CyberPower",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.1,
+      "cves": 2,
+      "sectors": "Energy, Water and Wastewater Systems, Healthcare and Public Health, Emergency Services, Transportation Systems",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-344-01",
+      "source": "ICS",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "vendor": "Cirrus Link Solutions, LLC",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 2,
+      "sectors": "Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "CVE-2026-147577",
+      "source": "KEV",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "date": "2026-12-10",
+      "due": "2026-12-13",
+      "severity": "EXPLOITED",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-145713",
+      "source": "MSRC",
+      "title": "Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-145712",
+      "source": "MSRC",
+      "title": "Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-145711",
+      "source": "MSRC",
+      "title": "Windows Admin Center Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-145693",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Server Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-139933",
+      "source": "MSRC",
+      "title": "Microsoft Teams SDK Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-136858",
+      "source": "KEV",
+      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "date": "2026-12-10",
+      "due": "2026-12-13",
+      "severity": "EXPLOITED",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attack",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CZ"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-132570",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-132569",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-118158",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-118155",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-105519",
+      "source": "KEV",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "date": "2026-12-10",
+      "due": "2026-12-13",
+      "severity": "EXPLOITED",
+      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentica",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-105519",
+      "source": "MSRC",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "CVE",
+      "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-0342",
+      "source": "KEV",
+      "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "date": "2026-12-10",
+      "due": "2026-12-24",
+      "severity": "EXPLOITED",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "MEDIUM",
+      "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "INFO",
+      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software S",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1260",
+      "source": "CCCS",
+      "title": "Microsoft security advisory (AV26-1260)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1260 Date: December 10, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Version 21H2 Prior to 10.0.19",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1259",
+      "source": "CCCS",
+      "title": "SolarWinds security advisory (AV26-1259)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1259 Date: December 10, 2026 As of December 10, 2026, SolarWinds is affected by vulnerabilities in the following product: Web Help Desk Prior to or equal to 2026.2.1 The Cyber Centre encourages users and administrators to review the provided web links and appl",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1258",
+      "source": "CCCS",
+      "title": "Atlassian security advisory (AV26-1258)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1258 Date: December 10, 2026 As of December 9, 2026, Atlassian is affected by vulnerabilities in the following products: Bamboo Data Center and Server Prior to 10.2.27 Prior to 11.0.8 Prior to 12.0.5 Prior to 12.1.14 Prior to 13.0.2 Bitbucket Data Center and S",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1257",
+      "source": "CCCS",
+      "title": "Citrix security advisory (AV26-1257)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1257 Date: December 10, 2026 As of December 10, 2026, Citrix is affected by vulnerabilities in the following products: Citrix EPA Clients for Linux Prior to 26.12.2 NetScaler ADC and NetScaler Gateway Prior to 13.1-64.43 Prior to 14.1-73.64 NetScaler ADC FIPS ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1256",
+      "source": "CCCS",
+      "title": "Fortinet security advisory (AV26-1256) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1256 Date: December 10, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1255",
+      "source": "CCCS",
+      "title": "Apache security advisory (AV26-1255)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1255 Date: December 10, 2026 As of June 8, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache HTTP Server Prior to or equal to 2.4.72 The Cyber Centre encourages users and administrators to review the provided web ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1254",
+      "source": "CCCS",
+      "title": "GitLab security advisory (AV26-1254)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1254 Date: December 10, 2026 As of December 9, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.3 Prior to 19.5.10 Prior to 19.4.12 The Cyber Centre encourages users a",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1253",
+      "source": "CCCS",
+      "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1224",
+      "source": "CCCS",
+      "title": "JetBrains security advisory (AV26-1224) – Update 2",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-10",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1224 Date: December 3, 2026 Updated: December 10, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 Update 1 Open-source reporting indicates that CVE-202",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -157,7 +866,7 @@
       "product": ".NET Framework",
       "date": "2026-12-09",
       "due": "2026-12-12",
-      "severity": "EXPLOITED",
+      "severity": "RANSOMWARE",
       "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
       "geo": {
@@ -190,25 +899,6 @@
       }
     },
     {
-      "id": "CVE-2026-122215",
-      "source": "MSRC",
-      "title": "Windows Cryptographic Services Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "CVE",
-      "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
@@ -216,7 +906,7 @@
       "product": "",
       "date": "2026-12-09",
       "severity": "HIGH",
-      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate",
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate valid",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
       "geo": {
         "worldwide": true,
@@ -244,196 +934,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1252",
-      "source": "CCCS",
-      "title": "Grafana security advisory (AV26-1252)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1252 Date: December 9, 2026 As of December 9, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 Grafana OSS Prior to 12",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1251",
-      "source": "CCCS",
-      "title": "Fortra security advisory (AV26-1251)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1251 Date: December 9, 2026 As of December 8, 2026, Fortra is affected by vulnerabilities in the following product: DCS for Windows Prior to 7.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updat",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1250",
-      "source": "CCCS",
-      "title": "Cisco security advisory (AV26-1250)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1250 Date: December 9, 2026 As of December 9, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Email Multiple versions On December 9, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to their ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1249",
-      "source": "CCCS",
-      "title": "F5 security advisory (AV26-1249)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1249 Date: December 9, 2026 As of December 9, 2026, F5 is affected by vulnerabilities in the following products: BIG-IP Prior to 21.1.0.4.0.48.3-EHF BIG-IP APM Multiple versions NGINX Gateway Fabric Prior to 2.9.2 F5 AI Guardrails and Red Team Prior to 10.160.",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1248",
-      "source": "CCCS",
-      "title": "Adobe security advisory (AV26-1248)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1248 Date: December 9, 2026 As of December 8, 2026, Adobe is affected by vulnerabilities in the following product: Adobe ColdFusion 2025 Prior to or equal to 2025.14 Adobe ColdFusion 2023 Prior to or equal to 2023.26 Adobe Experience Manager (AEM) Cloud Servic",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1247",
-      "source": "CCCS",
-      "title": "Erlang security advisory (AV26-1247)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1247 Date: December 9, 2026 As of December 9, 2026, Erlang is affected by vulnerabilities in the following product: OTP Multiple versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as th",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1246",
-      "source": "CCCS",
-      "title": "Google security advisory (AV26-1246)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1246 Date: December 9, 2026 As of December 8, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.58/59 (Windows/Mac), and 159.0.8154.58 (Linux) The Cyber Centre encourages users and admin",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1245",
-      "source": "CCCS",
-      "title": "MongoDB security advisory (AV26-1245)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review th",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1244",
-      "source": "CCCS",
-      "title": "WatchGuard security advisory (AV26-1244)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users a",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1243",
-      "source": "CCCS",
-      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-09",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 9, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -591,389 +1091,6 @@
           "FR"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-03",
-      "source": "ICS",
-      "title": "Hitachi Energy RTU500 series CMU",
-      "vendor": "Hitachi Energy",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.2,
-      "cves": 17,
-      "sectors": "Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Switzerland.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "CH"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-02",
-      "source": "ICS",
-      "title": "CISA Malcolm",
-      "vendor": "CISA",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.3,
-      "cves": 10,
-      "sectors": "Energy, Information Technology, Water and Wastewater Systems",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-01",
-      "source": "ICS",
-      "title": "CEFALY Connected",
-      "vendor": "CEFALY",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 1,
-      "sectors": "Healthcare and Public Health",
-      "summary": "Deployed: North America, Europe, Australia. Vendor HQ: Belgium.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "AU"
-        ],
-        "regions": [
-          "NA",
-          "EU"
-        ],
-        "hq": [
-          "BE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-321-03",
-      "source": "ICS",
-      "title": "Siemens Industrial Automation Software Products",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 1,
-      "sectors": "Critical Manufacturing, Food and Agriculture, Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-316-05",
-      "source": "ICS",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 2,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-316-04",
-      "source": "ICS",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-316-03",
-      "source": "ICS",
-      "title": "Siemens Industrial Edge Management",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-316-02",
-      "source": "ICS",
-      "title": "Siemens Desigo, Gridscale",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 1,
-      "sectors": "Critical Manufacturing, Energy, Information Technology",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-316-01",
-      "source": "ICS",
-      "title": "Siemens Building Automation and Energy Products",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 2,
-      "sectors": "Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CVE-2026-85937",
-      "source": "MSRC",
-      "title": "Windows Maps Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-70061",
-      "source": "MSRC",
-      "title": "Windows iSCSI Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-58648",
-      "source": "MSRC",
-      "title": "Microsoft SQL Server Denial of Service Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145698",
-      "source": "MSRC",
-      "title": "Windows Update Stack Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145697",
-      "source": "MSRC",
-      "title": "Windows Storage Information Disclosure Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145696",
-      "source": "MSRC",
-      "title": "Windows Host Guardian Service Tampering Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-139913",
-      "source": "MSRC",
-      "title": "Windows Workstation Service Information Disclosure Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-128173",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Online Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-109458",
-      "source": "MSRC",
-      "title": "Windows Parental Controls Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "CVE",
-      "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -1225,13 +1342,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1244,13 +1361,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1280,116 +1397,6 @@
       }
     },
     {
-      "id": "CVE-2026-61500",
-      "source": "KEV",
-      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "date": "2026-11-30",
-      "due": "2026-12-03",
-      "severity": "EXPLOITED",
-      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-125160",
-      "source": "KEV",
-      "title": "TYPO3 CMS Information Disclosure Vulnerability",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "date": "2026-11-30",
-      "due": "2026-12-14",
-      "severity": "EXPLOITED",
-      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-136716",
-      "source": "KEV",
-      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "date": "2026-11-27",
-      "due": "2026-11-30",
-      "severity": "EXPLOITED",
-      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-129243",
-      "source": "KEV",
-      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "date": "2026-11-27",
-      "due": "2026-11-30",
-      "severity": "EXPLOITED",
-      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-11-25",
-      "severity": "HIGH",
-      "summary": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of user or admin &nbsp;or an unauthenticated attack",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-24",
-      "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
@@ -1409,22 +1416,22 @@
       }
     },
     {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
-      "vendor": "Cisco",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "vendor": "",
       "product": "",
-      "date": "2026-11-23",
-      "severity": "CRITICAL",
-      "summary": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp; root . This vulnerability is due to the use of persi",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
-        "worldwide": true,
+        "worldwide": false,
         "countries": [
-          "US"
+          "GB"
         ],
         "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
