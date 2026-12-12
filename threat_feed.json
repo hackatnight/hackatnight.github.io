@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:06:21Z",
+  "updated": "2026-12-12T10:13:17Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,62 @@
   ],
   "items": [
     {
+      "id": "CVE-2026-140097",
+      "source": "KEV",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "vendor": "Vite",
+      "product": "Vite",
+      "date": "2026-12-11",
+      "due": "2026-12-14",
+      "severity": "EXPLOITED",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-122187",
+      "source": "MSRC",
+      "title": "Microsoft QUIC Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "CVE",
+      "summary": "Affected software updated with new package information.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-105519",
+      "source": "MSRC",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "CVE",
+      "summary": "In the Security Updates table, added Microsoft Visual Studio 2017 version 15.9, Microsoft Visual Studio 2019 version 16.11, Microsoft Visual Studio 2022 version 17.14, and Microsoft Visual Studio 2026 versions 18.11 and 18.13 because these products are also affected by this vulne",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
       "id": "CVE-2023-50387",
       "source": "MSRC",
       "title": "MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
@@ -69,6 +125,25 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1262",
+      "source": "CCCS",
+      "title": "PostgreSQL security advisory (AV26-1262)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-11",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1262 Date: December 11, 2026 As of December 10, 2026, pgadmin.org is affected by vulnerabilities in the following product: pgAdmin 4 Prior to 9.20 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary upd",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -475,44 +550,6 @@
       }
     },
     {
-      "id": "CVE-2026-132569",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-118158",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-118155",
       "source": "MSRC",
       "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
@@ -695,25 +732,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-1256 Date: December 10, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1255",
-      "source": "CCCS",
-      "title": "Apache security advisory (AV26-1255)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1255 Date: December 10, 2026 As of June 8, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache HTTP Server Prior to or equal to 2.4.72 The Cyber Centre encourages users and administrators to review the provided web ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1243,24 +1261,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-87887",
-      "source": "KEV",
-      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "date": "2026-12-03",
-      "due": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
