@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:39:25Z",
+  "updated": "2026-12-15T03:02:45Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,101 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-105519",
+      "source": "MSRC",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-14",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-14",
+      "severity": "HIGH",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-1265",
+      "source": "CCCS",
+      "title": "Progress security advisory (AV26-1265)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-14",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1265 Date: December 14, 2026 As of December 14, 2026, Progress is affected by vulnerabilities in the following product: ShareFile Storage Zones Controller Prior to or equal to v5.12.8 Prior to or equal to v6.1.x The Cyber Centre encourages users and administra",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1264",
+      "source": "CCCS",
+      "title": "Red Hat security advisory (AV26-1264)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-14",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1264 Date: December 14, 2026 As of December 12, 2026, Red Hat is affected by vulnerabilities in the following products: OpenShift Virtualization 4 and 5 All versions Red Hat Openshift Data Foundation 4 and 5 All versions The Cyber Centre encourages users and a",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1263",
+      "source": "CCCS",
+      "title": "Dell security advisory (AV26-1263)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-14",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1263 Date: December 14, 2026 As of December 8, 2026, Dell is affected by a vulnerability in the following product: Container Storage Modules Prior to 1.18.0 or later The Cyber Centre encourages users and administrators to review the provided web links and appl",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-140097",
       "source": "KEV",
@@ -550,25 +645,6 @@
       }
     },
     {
-      "id": "CVE-2026-118155",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-105519",
       "source": "KEV",
       "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -685,44 +761,6 @@
       }
     },
     {
-      "id": "AV26-1258",
-      "source": "CCCS",
-      "title": "Atlassian security advisory (AV26-1258)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1258 Date: December 10, 2026 As of December 9, 2026, Atlassian is affected by vulnerabilities in the following products: Bamboo Data Center and Server Prior to 10.2.27 Prior to 11.0.8 Prior to 12.0.5 Prior to 12.1.14 Prior to 13.0.2 Bitbucket Data Center and S",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1257",
-      "source": "CCCS",
-      "title": "Citrix security advisory (AV26-1257)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1257 Date: December 10, 2026 As of December 10, 2026, Citrix is affected by vulnerabilities in the following products: Citrix EPA Clients for Linux Prior to 26.12.2 NetScaler ADC and NetScaler Gateway Prior to 13.1-64.43 Prior to 14.1-73.64 NetScaler ADC FIPS ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1256",
       "source": "CCCS",
       "title": "Fortinet security advisory (AV26-1256) – Update 1",
@@ -751,25 +789,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10",
       "url": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1224",
-      "source": "CCCS",
-      "title": "JetBrains security advisory (AV26-1224) – Update 2",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1224 Date: December 3, 2026 Updated: December 10, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 Update 1 Open-source reporting indicates that CVE-202",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1109,25 +1128,6 @@
           "FR"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
