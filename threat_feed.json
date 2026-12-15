@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:02:45Z",
+  "updated": "2026-12-15T23:36:29Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,465 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-62840",
+      "source": "MSRC",
+      "title": "Linux Kernel Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-21413",
+      "source": "MSRC",
+      "title": "Raw Image Extension Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "CVE",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "ICSA-26-349-18",
+      "source": "ICS",
+      "title": "Siemens debsbom",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "LOW",
+      "cvss": 3.1,
+      "cves": 1,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-17",
+      "source": "ICS",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.6,
+      "cves": 5,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-16",
+      "source": "ICS",
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 7.8,
+      "cves": 2,
+      "sectors": "Critical Manufacturing, Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-15",
+      "source": "ICS",
+      "title": "Siemens SIMATIC S7-1500",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 7.5,
+      "cves": 2,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-14",
+      "source": "ICS",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "cvss": 6.5,
+      "cves": 2,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-13",
+      "source": "ICS",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.5,
+      "cves": 3,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-12",
+      "source": "ICS",
+      "title": "Siemens SICAM FCM Configurator",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 1,
+      "sectors": "Critical Manufacturing, Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-11",
+      "source": "ICS",
+      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 1,
+      "sectors": "Energy, Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-10",
+      "source": "ICS",
+      "title": "Siemens SCALANCE LPE9403 and LPE9423",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 7.1,
+      "cves": 2,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-09",
+      "source": "ICS",
+      "title": "Siemens Private Mendix Platform",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.1,
+      "cves": 1,
+      "sectors": "Critical Manufacturing, Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-08",
+      "source": "ICS",
+      "title": "Siemens Polarion",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.8,
+      "cves": 5,
+      "sectors": "Critical Manufacturing, Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-07",
+      "source": "ICS",
+      "title": "Siemens COMOS",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.8,
+      "cves": 5,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-06",
+      "source": "ICS",
+      "title": "Siemens Building X Access for Android/iOS",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "MEDIUM",
+      "cvss": 6.5,
+      "cves": 2,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-05",
+      "source": "ICS",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "vendor": "Schneider Electric",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 7.3,
+      "cves": 1,
+      "sectors": "Critical Manufacturing, Energy",
+      "summary": "Deployed: Worldwide. Vendor HQ: France.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "FR"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-04",
+      "source": "ICS",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "vendor": "Schneider Electric",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 1,
+      "sectors": "Energy, Critical Manufacturing, Commercial Facilities",
+      "summary": "Deployed: Worldwide. Vendor HQ: France.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "FR"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "AV26-1268",
+      "source": "CCCS",
+      "title": "Mozilla security advisory (AV26-1268)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1268 Date: December 15, 2026 As of December 15, 2026, Mozilla is affected by a vulnerability in the following product: Firefox Prior to 162.0.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary update",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1267",
+      "source": "CCCS",
+      "title": "GitLab security advisory (AV26-1267)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1266",
+      "source": "CCCS",
+      "title": "Apple security advisory (AV26-1266)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1266 Date: December 15, 2026 As of December 14, 2026, Apple is affected by vulnerabilities in the following products: iOS and iPadOS Prior to 26.7.4 Prior to 27.3 MacOS Golden Gate Prior to 27.3 MacOS Tahoe Prior to 26.7.4 MacOS Sequoia Prior to 15.8.4 Safari ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1203",
+      "source": "CCCS",
+      "title": "VMware security advisory (AV26-1203) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 15, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x version",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-105519",
       "source": "MSRC",
@@ -280,236 +739,6 @@
       }
     },
     {
-      "id": "AL26-031",
-      "source": "CCCS",
-      "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "EXPLOITED",
-      "summary": "Number: AL26-031 Date: December 10, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigati",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "ICSMA-26-344-01",
-      "source": "ICS-MED",
-      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-      "vendor": "Mindray",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "HIGH",
-      "cvss": 7.5,
-      "cves": 3,
-      "sectors": "Healthcare and Public Health",
-      "summary": "Deployed: Worldwide. Vendor HQ: China.",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "CN"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSMA-26-335-02",
-      "source": "ICS-MED",
-      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
-      "vendor": "OFFIS DCMTK",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.1,
-      "cves": 2,
-      "sectors": "Healthcare and Public Health",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSMA-26-335-01",
-      "source": "ICS-MED",
-      "title": "Nextgen Healthcare Mirth Connect (Update A)",
-      "vendor": "Innovar Healthcare, Nextgen Healthcare",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 3,
-      "sectors": "Healthcare and Public Health",
-      "summary": "Deployed: Worldwide. Vendor HQ: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US",
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-06",
-      "source": "ICS",
-      "title": "Systerel S2OPC",
-      "vendor": "Systerel",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "MEDIUM",
-      "cvss": 6.5,
-      "cves": 1,
-      "sectors": "Critical Manufacturing, Energy, Transportation Systems",
-      "summary": "Deployed: Europe, North America. Vendor HQ: France.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-      "geo": {
-        "worldwide": false,
-        "countries": [],
-        "regions": [
-          "NA",
-          "EU"
-        ],
-        "hq": [
-          "FR"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-05",
-      "source": "ICS",
-      "title": "Sunhillo Sureline",
-      "vendor": "Sunhillo",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 6,
-      "sectors": "Transportation Systems",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-04",
-      "source": "ICS",
-      "title": "Sungrow Logger1000A",
-      "vendor": "Sungrow",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.9,
-      "cves": 4,
-      "sectors": "Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: China.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "CN"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-03",
-      "source": "ICS",
-      "title": "Dynon SkyView HDX EFIS",
-      "vendor": "Dynon",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.3,
-      "cves": 4,
-      "sectors": "Transportation Systems",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-02",
-      "source": "ICS",
-      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-      "vendor": "CyberPower",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.1,
-      "cves": 2,
-      "sectors": "Energy, Water and Wastewater Systems, Healthcare and Public Health, Emergency Services, Transportation Systems",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-344-01",
-      "source": "ICS",
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "vendor": "Cirrus Link Solutions, LLC",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "cves": 2,
-      "sectors": "Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
       "id": "CVE-2026-147577",
       "source": "KEV",
       "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
@@ -587,25 +816,6 @@
       }
     },
     {
-      "id": "CVE-2026-145693",
-      "source": "MSRC",
-      "title": "Microsoft Exchange Server Spoofing Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscript",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-139933",
       "source": "MSRC",
       "title": "Microsoft Teams SDK Spoofing Vulnerability",
@@ -665,25 +875,6 @@
       }
     },
     {
-      "id": "CVE-2026-105519",
-      "source": "MSRC",
-      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "CVE-2026-0342",
       "source": "KEV",
       "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
@@ -739,63 +930,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1259",
-      "source": "CCCS",
-      "title": "SolarWinds security advisory (AV26-1259)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1259 Date: December 10, 2026 As of December 10, 2026, SolarWinds is affected by vulnerabilities in the following product: Web Help Desk Prior to or equal to 2026.2.1 The Cyber Centre encourages users and administrators to review the provided web links and appl",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1256",
-      "source": "CCCS",
-      "title": "Fortinet security advisory (AV26-1256) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1256 Date: December 10, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1253",
-      "source": "CCCS",
-      "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -993,144 +1127,6 @@
       }
     },
     {
-      "id": "ICSA-26-342-09",
-      "source": "ICS",
-      "title": "Siemens Mendix Runtime",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "MEDIUM",
-      "cvss": 5.4,
-      "cves": 1,
-      "sectors": "Critical Manufacturing, Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-08",
-      "source": "ICS",
-      "title": "Siemens Mendix OIDC Provider",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.7,
-      "cves": 1,
-      "sectors": "Critical Manufacturing, Energy",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-07",
-      "source": "ICS",
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-06",
-      "source": "ICS",
-      "title": "Siemens Industrial Edge",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 5,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-05",
-      "source": "ICS",
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 1,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-342-04",
-      "source": "ICS",
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "vendor": "Schneider Electric, Broadcom",
-      "product": "",
-      "date": "2026-12-08",
-      "severity": "HIGH",
-      "cvss": 8.1,
-      "cves": 1,
-      "sectors": "Energy, Critical Manufacturing, Commercial Facilities",
-      "summary": "Deployed: Worldwide. Vendor HQ: France.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "FR"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
       "id": "CVE-2026-145693",
       "source": "KEV",
       "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -1285,13 +1281,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1304,13 +1300,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1342,13 +1338,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1361,13 +1357,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
       "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "severity": "BLOG",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1399,13 +1395,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1418,13 +1414,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
