@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:44:08Z",
+  "updated": "2026-12-16T20:07:02Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,43 @@
   ],
   "items": [
     {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "BLOG",
+      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CVE-2026-86934",
+      "source": "KEV",
+      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
       "id": "CVE-2026-62840",
       "source": "MSRC",
       "title": "Linux Kernel Elevation of Privilege Vulnerability",
@@ -72,6 +109,66 @@
       }
     },
     {
+      "id": "CVE-2026-58073",
+      "source": "KEV",
+      "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CH"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-58072",
+      "source": "KEV",
+      "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CH"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-41225",
+      "source": "KEV",
+      "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
       "id": "CVE-2026-21413",
       "source": "MSRC",
       "title": "Raw Image Extension Remote Code Execution Vulnerability",
@@ -88,6 +185,459 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-142383",
+      "source": "KEV",
+      "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-131524",
+      "source": "KEV",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall T",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-120017",
+      "source": "KEV",
+      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "DE"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2025-54249",
+      "source": "KEV",
+      "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "date": "2026-12-16",
+      "due": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2025-46337",
+      "source": "KEV",
+      "title": "ADOdb SQL Injection Vulnerability",
+      "vendor": "ADOdb",
+      "product": "ADOdb",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2025-4576",
+      "source": "KEV",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2025-4388",
+      "source": "KEV",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2025-4123",
+      "source": "KEV",
+      "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "vendor": "Grafana",
+      "product": "Grafana",
+      "date": "2026-12-16",
+      "due": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2025-29927",
+      "source": "KEV",
+      "title": "Vercel Next.js Improper Authorization Vulnerability",
+      "vendor": "Vercel",
+      "product": "Next.js",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2024-38474",
+      "source": "KEV",
+      "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "vendor": "Apache",
+      "product": "HTTP Server",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2024-37152",
+      "source": "KEV",
+      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "vendor": "Argo Project",
+      "product": "Argo CD",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "HIGH",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "INFO",
+      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software ",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "CRITICAL",
+      "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "HIGH",
+      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VP",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "AV26-461",
+      "source": "CCCS",
+      "title": "F5 security advisory (AV26-461) - Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-461 Date: May 13, 2026 Updated: December 16, 2026 On May 13, 2026, F5 published security updates for multiple products. Included were updates for the following: BIG-IP (all modules) – multiple versions BIG-IP APM – multiple versions BIG-IP Advanced WAF/ASM – m",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1273",
+      "source": "CCCS",
+      "title": "Cisco security advisory (AV26-1273) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47 and 9",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1272",
+      "source": "CCCS",
+      "title": "JetBrains security advisory (AV26-1272)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1272 Date: December 16, 2026 As of December 15, 2026, JetBrains is affected by vulnerabilities in the following products: Bazel plugin Prior to 2026.3.2 Exposed Prior to 1.6.2 Hub Prior to 2026.3.2121 The Cyber Centre encourages users and administrators to rev",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1271",
+      "source": "CCCS",
+      "title": "Google security advisory (AV26-1271)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1271 Date: December 16, 2026 As of December 15, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.107/.108 (Windows/Mac), and 159.0.8154.107 (Linux) The Cyber Centre encourages users and",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1270",
+      "source": "CCCS",
+      "title": "Oracle Corporation security advisory (AV26-1270)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1270 Date: December 16, 2026 As of December 15, 2026, Oracle Corporation is affected by vulnerabilities in the following products: Helidon JD Edwards EnterpriseOne Tools Management Cloud Engine Oracle AI Database Private Agent Factory Oracle Access Manager Ora",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1269",
+      "source": "CCCS",
+      "title": "SolarWinds security advisory (AV26-1269)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to review the provided web links ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1256",
+      "source": "CCCS",
+      "title": "Fortinet security advisory (AV26-1256) – Update 2",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1256 Date: December 10, 2026 Updated: December 16, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1203",
+      "source": "CCCS",
+      "title": "VMware security advisory (AV26-1203) – Update 2",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 16, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x version",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1137",
+      "source": "CCCS",
+      "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1137 Date: November 10, 2026 Updated: December 16, 2026 As of November 10, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP NetWeaver AS ABAP (Internet Communication Manager) Versions KRNL64UC 7.53, KERNEL 7.53, 7.54, 7.77, 7.93, 9.16",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -436,44 +986,6 @@
       }
     },
     {
-      "id": "CVE-2026-142119",
-      "source": "KEV",
-      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "date": "2026-12-15",
-      "due": "2026-12-18",
-      "severity": "EXPLOITED",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-123903",
-      "source": "KEV",
-      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "date": "2026-12-15",
-      "due": "2026-12-18",
-      "severity": "EXPLOITED",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations,",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
       "id": "AV26-1268",
       "source": "CCCS",
       "title": "Mozilla security advisory (AV26-1268)",
@@ -483,63 +995,6 @@
       "severity": "ADVISORY",
       "summary": "Serial Number: AV26-1268 Date: December 15, 2026 As of December 15, 2026, Mozilla is affected by a vulnerability in the following product: Firefox Prior to 162.0.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary update",
       "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1267",
-      "source": "CCCS",
-      "title": "GitLab security advisory (AV26-1267)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-15",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1266",
-      "source": "CCCS",
-      "title": "Apple security advisory (AV26-1266)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-15",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1266 Date: December 15, 2026 As of December 14, 2026, Apple is affected by vulnerabilities in the following products: iOS and iPadOS Prior to 26.7.4 Prior to 27.3 MacOS Golden Gate Prior to 27.3 MacOS Tahoe Prior to 26.7.4 MacOS Sequoia Prior to 15.8.4 Safari ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1203",
-      "source": "CCCS",
-      "title": "VMware security advisory (AV26-1203) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-15",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 15, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x version",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -585,81 +1040,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1265",
-      "source": "CCCS",
-      "title": "Progress security advisory (AV26-1265)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-14",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1265 Date: December 14, 2026 As of December 14, 2026, Progress is affected by vulnerabilities in the following product: ShareFile Storage Zones Controller Prior to or equal to v5.12.8 Prior to or equal to v6.1.x The Cyber Centre encourages users and administra",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1264",
-      "source": "CCCS",
-      "title": "Red Hat security advisory (AV26-1264)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-14",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1264 Date: December 14, 2026 As of December 12, 2026, Red Hat is affected by vulnerabilities in the following products: OpenShift Virtualization 4 and 5 All versions Red Hat Openshift Data Foundation 4 and 5 All versions The Cyber Centre encourages users and a",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1263",
-      "source": "CCCS",
-      "title": "Dell security advisory (AV26-1263)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-14",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1263 Date: December 14, 2026 As of December 8, 2026, Dell is affected by a vulnerability in the following product: Container Storage Modules Prior to 1.18.0 or later The Cyber Centre encourages users and administrators to review the provided web links and appl",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-140097",
-      "source": "KEV",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "vendor": "Vite",
-      "product": "Vite",
-      "date": "2026-12-11",
-      "due": "2026-12-14",
-      "severity": "EXPLOITED",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
@@ -717,83 +1097,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1262",
-      "source": "CCCS",
-      "title": "PostgreSQL security advisory (AV26-1262)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1262 Date: December 11, 2026 As of December 10, 2026, pgadmin.org is affected by vulnerabilities in the following product: pgAdmin 4 Prior to 9.20 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary upd",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1261",
-      "source": "CCCS",
-      "title": "MongoDB security advisory (AV26-1261)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1261 Date: December&nbsp;11, 2026 As of December&nbsp;10, 2026, MongoDB is affected by a vulnerability in the following product: Python Driver Prior to or equal to&nbsp;4.20.2 The Cyber Centre encourages users and administrators to review the provided web link",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1260",
-      "source": "CCCS",
-      "title": "Microsoft security advisory (AV26-1260) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1260 Date: December 10, 2026 Updated: December 11, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Ve",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-147577",
-      "source": "KEV",
-      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "date": "2026-12-10",
-      "due": "2026-12-13",
-      "severity": "EXPLOITED",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
       }
     },
     {
@@ -873,66 +1176,6 @@
       }
     },
     {
-      "id": "CVE-2026-136858",
-      "source": "KEV",
-      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "date": "2026-12-10",
-      "due": "2026-12-13",
-      "severity": "EXPLOITED",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attack",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CZ"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-105519",
-      "source": "KEV",
-      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "date": "2026-12-10",
-      "due": "2026-12-13",
-      "severity": "EXPLOITED",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentica",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-0342",
-      "source": "KEV",
-      "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "date": "2026-12-10",
-      "due": "2026-12-24",
-      "severity": "EXPLOITED",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
@@ -942,25 +1185,6 @@
       "severity": "MEDIUM",
       "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "INFO",
-      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software S",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -987,124 +1211,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-52910",
-      "source": "KEV",
-      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "date": "2026-12-09",
-      "due": "2026-12-12",
-      "severity": "EXPLOITED",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may e",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-23871",
-      "source": "KEV",
-      "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "date": "2026-12-09",
-      "due": "2026-12-23",
-      "severity": "EXPLOITED",
-      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displaye",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-145717",
-      "source": "KEV",
-      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "date": "2026-12-09",
-      "due": "2026-12-12",
-      "severity": "EXPLOITED",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted reques",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-144435",
-      "source": "KEV",
-      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "date": "2026-12-09",
-      "due": "2026-12-23",
-      "severity": "EXPLOITED",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system t",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-142748",
-      "source": "KEV",
-      "title": "Microsoft .NET Framework Code Injection Vulnerability",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "date": "2026-12-09",
-      "due": "2026-12-12",
-      "severity": "RANSOMWARE",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-131530",
-      "source": "KEV",
-      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "vendor": "Cisco",
-      "product": "Secure Email Gateway",
-      "date": "2026-12-09",
-      "due": "2026-12-12",
-      "severity": "EXPLOITED",
-      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitra",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
       }
     },
     {
@@ -1165,44 +1271,6 @@
       }
     },
     {
-      "id": "CVE-2026-145693",
-      "source": "KEV",
-      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "date": "2026-12-07",
-      "due": "2026-12-10",
-      "severity": "EXPLOITED",
-      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-80326",
-      "source": "KEV",
-      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "date": "2026-12-04",
-      "due": "2026-12-07",
-      "severity": "EXPLOITED",
-      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over t",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
@@ -1260,44 +1328,6 @@
       }
     },
     {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-03",
-      "severity": "HIGH",
-      "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP reques",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
@@ -1317,22 +1347,22 @@
       }
     },
     {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "HIGH",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded conte",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
-        "worldwide": true,
+        "worldwide": false,
         "countries": [
-          "US"
+          "GB"
         ],
         "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -1374,25 +1404,6 @@
       }
     },
     {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "CRITICAL",
-      "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory&nb",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
@@ -1421,25 +1432,6 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
-      "title": "Why threat hunting should matter to every board",
-      "vendor": "",
-      "product": "",
-      "date": "2026-11-17",
-      "severity": "BLOG",
-      "summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.",
-      "url": "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
       "geo": {
         "worldwide": false,
         "countries": [
