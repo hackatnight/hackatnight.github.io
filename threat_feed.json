@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:40:30Z",
+  "updated": "2026-12-17T14:46:43Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,44 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-777",
+      "source": "CCCS",
+      "title": "Veeam security advisory (AV26-777) – Update 2",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 17, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicate",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1243",
+      "source": "CCCS",
+      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 16, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azur",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -605,25 +643,6 @@
       }
     },
     {
-      "id": "AV26-1269",
-      "source": "CCCS",
-      "title": "SolarWinds security advisory (AV26-1269)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to review the provided web links ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1256",
       "source": "CCCS",
       "title": "Fortinet security advisory (AV26-1256) – Update 2",
@@ -633,25 +652,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-1256 Date: December 10, 2026 Updated: December 16, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1203",
-      "source": "CCCS",
-      "title": "VMware security advisory (AV26-1203) – Update 2",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 16, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x version",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1332,25 +1332,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
@@ -1370,13 +1351,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "date": "2026-12-02",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1408,13 +1389,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1434,6 +1415,25 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
