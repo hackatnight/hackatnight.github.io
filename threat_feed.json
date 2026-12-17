@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:29:20Z",
+  "updated": "2026-12-17T22:59:05Z",
   "sources": [
     {
       "id": "KEV",
@@ -344,6 +344,233 @@
       }
     },
     {
+      "id": "CVE-2026-139928",
+      "source": "MSRC",
+      "title": "Microsoft Exchange Online Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-136560",
+      "source": "MSRC",
+      "title": "Azure Synapse Spoofing Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-133146",
+      "source": "KEV",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "date": "2026-12-17",
+      "due": "2026-12-20",
+      "severity": "EXPLOITED",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-125457",
+      "source": "MSRC",
+      "title": "M365 Copilot Information Disclosure Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-125148",
+      "source": "MSRC",
+      "title": "Microsoft Purview Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-124132",
+      "source": "MSRC",
+      "title": "M365 Copilot Information Disclosure Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-124115",
+      "source": "MSRC",
+      "title": "M365 Copilot Information Disclosure Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-122186",
+      "source": "MSRC",
+      "title": "Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-116716",
+      "source": "MSRC",
+      "title": "Azure AI Foundry Information Disclosure Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CVE-2026-109489",
+      "source": "MSRC",
+      "title": "Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CVE",
+      "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "HIGH",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
+      "id": "CISCO",
+      "source": "CISCO",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+      "vendor": "Cisco",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "HIGH",
+      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VP",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
+      }
+    },
+    {
       "id": "AV26-777",
       "source": "CCCS",
       "title": "Veeam security advisory (AV26-777) – Update 2",
@@ -353,6 +580,82 @@
       "severity": "EXPLOITED",
       "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 17, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicate",
       "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1283",
+      "source": "CCCS",
+      "title": "Tenable security advisory (AV26-1283)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1283 Date: December 17, 2026 As of December 17, 2026, Tenable is affected by vulnerabilities in the following product: Security Center Prior to 6.8.0 Prior to 6.9.1 Prior to 6.10.0 The Cyber Centre encourages users and administrators to review the provided web",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1282",
+      "source": "CCCS",
+      "title": "Zimbra security advisory (AV26-1282)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the pro",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1281",
+      "source": "CCCS",
+      "title": "Acronis security advisory (AV26-1281)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1281 Date: December 17, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel &amp; WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in th",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1280",
+      "source": "CCCS",
+      "title": "Apache Software Foundation security advisory (AV26-1280)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1280 Date: December 17, 2026 As of December 17, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Traffic Server Prior to or equal to 10.2.1 The Cyber Centre encourages users and administrators to review the provi",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -458,25 +761,6 @@
       }
     },
     {
-      "id": "AV26-1243",
-      "source": "CCCS",
-      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 16, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azur",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "Supporting the UK through the migration to post-quantum cryptography",
@@ -511,25 +795,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-62840",
-      "source": "MSRC",
-      "title": "Linux Kernel Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -590,25 +855,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-21413",
-      "source": "MSRC",
-      "title": "Raw Image Extension Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -785,24 +1031,6 @@
       }
     },
     {
-      "id": "CVE-2025-4123",
-      "source": "KEV",
-      "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "vendor": "Grafana",
-      "product": "Grafana",
-      "date": "2026-12-16",
-      "due": "2026-12-30",
-      "severity": "EXPLOITED",
-      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -857,82 +1085,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "HIGH",
-      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VP",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1274",
-      "source": "CCCS",
-      "title": "Nokia security advisory (AV26-1274)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users and administrators to review the",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1273",
-      "source": "CCCS",
-      "title": "Cisco security advisory (AV26-1273) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47 and 9",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1137",
-      "source": "CCCS",
-      "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1137 Date: November 10, 2026 Updated: December 16, 2026 As of November 10, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP NetWeaver AS ABAP (Internet Communication Manager) Versions KRNL64UC 7.53, KERNEL 7.53, 7.54, 7.77, 7.93, 9.16",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -1025,158 +1177,6 @@
           "DE"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CVE-2026-105519",
-      "source": "MSRC",
-      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-14",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CISCO",
-      "source": "CISCO",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "vendor": "Cisco",
-      "product": "",
-      "date": "2026-12-14",
-      "severity": "HIGH",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-122187",
-      "source": "MSRC",
-      "title": "Microsoft QUIC Spoofing Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "CVE",
-      "summary": "Affected software updated with new package information.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-105519",
-      "source": "MSRC",
-      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "CVE",
-      "summary": "In the Security Updates table, added Microsoft Visual Studio 2017 version 15.9, Microsoft Visual Studio 2019 version 16.11, Microsoft Visual Studio 2022 version 17.14, and Microsoft Visual Studio 2026 versions 18.11 and 18.13 because these products are also affected by this vulne",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2023-50387",
-      "source": "MSRC",
-      "title": "MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-11",
-      "severity": "CVE",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145713",
-      "source": "MSRC",
-      "title": "Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145712",
-      "source": "MSRC",
-      "title": "Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-145711",
-      "source": "MSRC",
-      "title": "Windows Admin Center Elevation of Privilege Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -1372,25 +1372,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
@@ -1410,13 +1391,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1436,6 +1417,25 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
