@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:07:02Z",
+  "updated": "2026-12-17T01:30:05Z",
   "sources": [
     {
       "id": "KEV",
@@ -188,6 +188,26 @@
       }
     },
     {
+      "id": "CVE-2026-145705",
+      "source": "KEV",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "date": "2026-12-16",
+      "due": "2026-12-19",
+      "severity": "EXPLOITED",
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
       "id": "CVE-2026-142383",
       "source": "KEV",
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
@@ -245,6 +265,25 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-118740",
+      "source": "MSRC",
+      "title": "Aspire Security Feature Bypass Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "CVE",
+      "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -376,24 +415,6 @@
       }
     },
     {
-      "id": "CVE-2024-37152",
-      "source": "KEV",
-      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
       "id": "CISCO",
       "source": "CISCO",
       "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -479,6 +500,25 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-461 Date: May 13, 2026 Updated: December 16, 2026 On May 13, 2026, F5 published security updates for multiple products. Included were updates for the following: BIG-IP (all modules) – multiple versions BIG-IP APM – multiple versions BIG-IP Advanced WAF/ASM – m",
       "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1274",
+      "source": "CCCS",
+      "title": "Nokia security advisory (AV26-1274)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-16",
+      "severity": "ADVISORY",
+      "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users and administrators to review the",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -986,25 +1026,6 @@
       }
     },
     {
-      "id": "AV26-1268",
-      "source": "CCCS",
-      "title": "Mozilla security advisory (AV26-1268)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-15",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1268 Date: December 15, 2026 As of December 15, 2026, Mozilla is affected by a vulnerability in the following product: Firefox Prior to 162.0.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary update",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "CVE-2026-105519",
       "source": "MSRC",
       "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
@@ -1147,25 +1168,6 @@
       "severity": "CVE",
       "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-139933",
-      "source": "MSRC",
-      "title": "Microsoft Teams SDK Spoofing Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-10",
-      "severity": "CVE",
-      "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
       "geo": {
         "worldwide": true,
         "countries": [
