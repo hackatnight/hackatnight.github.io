@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:45:44Z",
+  "updated": "2026-12-18T14:33:54Z",
   "sources": [
     {
       "id": "KEV",
@@ -73,6 +73,82 @@
           "US"
         ],
         "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "AV26-1286",
+      "source": "CCCS",
+      "title": "Nodejs security advisory (AV26-1286)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1286 Date: December 18, 2026 As of December 17, 2026, Nodejs is affected by a vulnerability in the following product: node.js Prior to v26.15.1 Prior to 27.0.0-alpha.0.4.0 The Cyber Centre encourages users and administrators to review the provided web links an",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1285",
+      "source": "CCCS",
+      "title": "ServiceNow security advisory (AV26-1285)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch 5c Prior to Australia Patc",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1284",
+      "source": "CCCS",
+      "title": "Progress security advisory (AV26-1284)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1284 Date: December 18, 2026 As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product: Flowmon Prior to 12.5.12 Prior to 13.0.17 Prior to 13.1.6 The Cyber Centre encourages users and administrators to review the provid",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1227",
+      "source": "CCCS",
+      "title": "Mitel security advisory (AV26-1227) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1227 Date: December 3, 2026 Updated: December 18, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equa",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -571,25 +647,6 @@
       }
     },
     {
-      "id": "AV26-777",
-      "source": "CCCS",
-      "title": "Veeam security advisory (AV26-777) – Update 2",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 17, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicate",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1283",
       "source": "CCCS",
       "title": "Tenable security advisory (AV26-1283)",
@@ -685,44 +742,6 @@
       }
     },
     {
-      "id": "AV26-1278",
-      "source": "CCCS",
-      "title": "PHP security advisory (AV26-1278)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1278 Date: December 17, 2026 As of December 17, 2026, PHP is affected by vulnerabilities in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1277",
-      "source": "CCCS",
-      "title": "SonicWall security advisory (AV26-1277)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1276",
       "source": "CCCS",
       "title": "Drupal security advisory (AV26-1276) – Update 1",
@@ -732,25 +751,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial Number: AV26-1276 Date: December 17, 2026 As of December 16, 2026, Drupal is affected by a vulnerability in the following product: Drupal core Prior to 10.6.24 Prior to 11.4.15 Prior to 11.5.1 Prior to 12.0.1 Drupal indicates that CVE-2026-154269 is exploited in the wild. ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1275",
-      "source": "CCCS",
-      "title": "Barracuda security advisory (AV26-1275) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1275 Date: December 17, 2026 As of December 16, 2026, Barracuda is affected by a vulnerability in the following product: Email Security Gateway (ESG) Prior to 9.4.0.033 Barracuda indicates that CVE-2026-151754 is exploited in the wild. Update 1 On December 17,",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1372,25 +1372,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
@@ -1410,13 +1391,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
-      "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "date": "2026-12-01",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1436,6 +1417,25 @@
       "severity": "BLOG",
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
