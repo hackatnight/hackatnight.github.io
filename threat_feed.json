@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:24:26Z",
+  "updated": "2026-12-18T22:57:56Z",
   "sources": [
     {
       "id": "KEV",
@@ -190,9 +190,28 @@
       }
     },
     {
+      "id": "AV26-1281",
+      "source": "CCCS",
+      "title": "Acronis security advisory (AV26-1281) - Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1281 Date: December 17, 2026 Updated: December 18, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel &amp; WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
       "id": "AV26-1227",
       "source": "CCCS",
-      "title": "Mitel security advisory (AV26-1227) – Update 1",
+      "title": "Mitel security advisory (AV26-1227) – Update 2",
       "vendor": "",
       "product": "",
       "date": "2026-12-18",
@@ -732,25 +751,6 @@
       "severity": "ADVISORY",
       "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the pro",
       "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1281",
-      "source": "CCCS",
-      "title": "Acronis security advisory (AV26-1281)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1281 Date: December 17, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel &amp; WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in th",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
       "geo": {
         "worldwide": false,
         "countries": [
