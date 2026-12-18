@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:33:54Z",
+  "updated": "2026-12-18T19:24:26Z",
   "sources": [
     {
       "id": "KEV",
@@ -73,6 +73,63 @@
           "US"
         ],
         "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "AV26-1289",
+      "source": "CCCS",
+      "title": "SonicWall security advisory (AV26-1289)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) The Cyber Centre encourages users and administrators to review t",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1288",
+      "source": "CCCS",
+      "title": "Spring security advisory (AV26-1288)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1288 Date: December 18, 2026 As of November 23, 2026, Spring is affected by a vulnerability in the following products: Spring AI Prior to 2.1.1 Prior to 2.0.4 Spring Data Elasticsearch Prior to 6.0.9 Prior to 6.1.3 Spring Data Integration Prior to 7.2.1 Prior ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1287",
+      "source": "CCCS",
+      "title": "Google security advisory (AV26-1287)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The Cyber Centre encourages users and",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -704,63 +761,6 @@
       }
     },
     {
-      "id": "AV26-1280",
-      "source": "CCCS",
-      "title": "Apache Software Foundation security advisory (AV26-1280)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1280 Date: December 17, 2026 As of December 17, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Traffic Server Prior to or equal to 10.2.1 The Cyber Centre encourages users and administrators to review the provi",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1279",
-      "source": "CCCS",
-      "title": "VMware security advisory (AV26-1279)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1279 Date: December 17, 2026 As of December 17, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation Prior to ESXi-9.1.2.0-25946735 VMware vSphere Foundation Prior to ESXi-9.1.2.0-25946735 VMware Cloud Foundation Prior",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1276",
-      "source": "CCCS",
-      "title": "Drupal security advisory (AV26-1276) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1276 Date: December 17, 2026 As of December 16, 2026, Drupal is affected by a vulnerability in the following product: Drupal core Prior to 10.6.24 Prior to 11.4.15 Prior to 11.5.1 Prior to 12.0.1 Drupal indicates that CVE-2026-154269 is exploited in the wild. ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "Supporting the UK through the migration to post-quantum cryptography",
@@ -1334,13 +1334,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1353,13 +1353,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
       "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [

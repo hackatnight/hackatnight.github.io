@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18 14:33:10 UTC",
+  "lastUpdated": "2026-12-18 19:23:46 UTC",
   "summary": "21/24 NODES NOMINAL",
   "services": [
     {
@@ -7,7 +7,7 @@
       "name": "📡 Frontier Fiber (FL ISP)",
       "url": "https://frontier.com/helpcenter/categories/internet/troubleshooting/service-status",
       "http_status": 200,
-      "latency_ms": 1732,
+      "latency_ms": 836,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -26,17 +26,17 @@
       "type": "radar:5650",
       "geo": {
         "host": "frontier.com",
-        "ip": "23.61.161.28",
-        "city": "Mount Prospect",
-        "region": "Illinois",
+        "ip": "23.36.92.198",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 42.066,
-        "lon": -87.937,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Akamai Technologies, Inc.",
         "asn": 16625,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -44,7 +44,7 @@
       "name": "📡 Comcast / Xfinity (FL ISP)",
       "url": "https://www.xfinity.com/support/status",
       "http_status": 200,
-      "latency_ms": 1259,
+      "latency_ms": 1009,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -63,17 +63,17 @@
       "type": "radar:7922",
       "geo": {
         "host": "www.xfinity.com",
-        "ip": "23.61.103.173",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "23.52.215.147",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Akamai Technologies, Inc.",
         "asn": 16625,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -81,7 +81,7 @@
       "name": "📡 Spectrum / Charter (FL ISP)",
       "url": "https://www.spectrum.net/support/internet/outage",
       "http_status": 200,
-      "latency_ms": 2864,
+      "latency_ms": 1809,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -100,17 +100,17 @@
       "type": "radar:20115,33363",
       "geo": {
         "host": "www.spectrum.net",
-        "ip": "143.204.204.102",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "65.8.20.94",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -118,7 +118,7 @@
       "name": "📡 AT&T Fiber (FL ISP)",
       "url": "https://www.att.com/outages/",
       "http_status": 200,
-      "latency_ms": 1149,
+      "latency_ms": 1170,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -137,17 +137,17 @@
       "type": "radar:7018",
       "geo": {
         "host": "www.att.com",
-        "ip": "23.43.10.142",
-        "city": "Mount Prospect",
-        "region": "Illinois",
+        "ip": "184.86.166.253",
+        "city": "Dallas",
+        "region": "Texas",
         "country": "United States",
         "countryCode": "US",
-        "lat": 42.066,
-        "lon": -87.937,
+        "lat": 32.783,
+        "lon": -96.807,
         "network": "Akamai Technologies, Inc.",
         "asn": 16625,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -155,7 +155,7 @@
       "name": "📶 T-Mobile 5G Home ISP",
       "url": "https://www.t-mobile.com/support/coverage",
       "http_status": 200,
-      "latency_ms": 1331,
+      "latency_ms": 705,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -174,17 +174,17 @@
       "type": "radar:21928",
       "geo": {
         "host": "www.t-mobile.com",
-        "ip": "2.21.9.235",
-        "city": "Mount Prospect",
-        "region": "Illinois",
+        "ip": "23.34.62.167",
+        "city": "San Diego",
+        "region": "California",
         "country": "United States",
         "countryCode": "US",
-        "lat": 42.066,
-        "lon": -87.937,
-        "network": "Akamai Technologies",
+        "lat": 32.716,
+        "lon": -117.165,
+        "network": "Akamai Technologies, Inc.",
         "asn": 20940,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -192,7 +192,7 @@
       "name": "📡 Verizon 5G / Fios ISP",
       "url": "https://www.verizon.com/support/check-network-status/",
       "http_status": 200,
-      "latency_ms": 4260,
+      "latency_ms": 1917,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -211,17 +211,17 @@
       "type": "radar:701,6167",
       "geo": {
         "host": "www.verizon.com",
-        "ip": "23.205.89.29",
-        "city": "Mount Prospect",
-        "region": "Illinois",
+        "ip": "23.222.3.169",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 42.066,
-        "lon": -87.937,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Akamai International, BV",
         "asn": 20940,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -229,7 +229,7 @@
       "name": "📡 CenturyLink / Quantum (FL)",
       "url": "https://www.quantumfiber.com",
       "http_status": 200,
-      "latency_ms": 1465,
+      "latency_ms": 1585,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -258,7 +258,7 @@
         "network": "Section.io, Inc.",
         "asn": 136133,
         "cdn": false,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -266,7 +266,7 @@
       "name": "📡 Hotwire Fision (FL Fiber)",
       "url": "https://gethotwired.com",
       "http_status": 200,
-      "latency_ms": 1871,
+      "latency_ms": 1260,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -285,7 +285,7 @@
       "type": "radar:23089",
       "geo": {
         "host": "gethotwired.com",
-        "ip": "104.18.8.222",
+        "ip": "104.18.9.222",
         "city": "San Francisco",
         "region": "California",
         "country": "United States",
@@ -295,7 +295,7 @@
         "network": "Cloudflare, Inc.",
         "asn": 13335,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -303,7 +303,7 @@
       "name": "🛰️ Starlink Satellite ISP",
       "url": "https://www.starlink.com",
       "http_status": 200,
-      "latency_ms": 1577,
+      "latency_ms": 878,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -332,7 +332,7 @@
         "network": "Fastly, Inc.",
         "asn": 54113,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621854
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "🟦 Microsoft Azure",
       "url": "https://azure.status.microsoft/en-us/status",
       "http_status": 200,
-      "latency_ms": 132,
+      "latency_ms": 118,
       "state": "ONLINE",
       "detail": "No active Azure incidents",
       "sources": [
@@ -352,24 +352,24 @@
         {
           "source": "Azure management API",
           "state": "ONLINE",
-          "detail": "HTTP 400 in 76 ms"
+          "detail": "HTTP 400 in 83 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "azure",
       "geo": {
         "host": "azure.status.microsoft",
-        "ip": "135.224.66.248",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "172.178.195.168",
+        "city": "San Jose",
+        "region": "California",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 37.339,
+        "lon": -121.895,
         "network": "Microsoft Limited",
         "asn": 8075,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621855
       }
     },
     {
@@ -377,7 +377,7 @@
       "name": "📧 Microsoft Outlook",
       "url": "https://portal.office.com/servicestatus",
       "http_status": 200,
-      "latency_ms": 885,
+      "latency_ms": 328,
       "state": "ONLINE",
       "detail": "Page reachable (HTTP 200) // no status feed",
       "sources": [
@@ -389,7 +389,7 @@
         {
           "source": "Microsoft sign-in",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 26 ms"
+          "detail": "HTTP 200 in 71 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -406,7 +406,7 @@
         "network": "Microsoft Corporation",
         "asn": 8075,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621855
       }
     },
     {
@@ -414,7 +414,7 @@
       "name": "🔄 MS Exchange Online",
       "url": "https://outlook.office365.com/owa/healthcheck.htm",
       "http_status": 417,
-      "latency_ms": 671,
+      "latency_ms": 124,
       "state": "ONLINE",
       "detail": "Microsoft sign-in reachable // Blocked by site (HTTP 417) // can't verify",
       "sources": [
@@ -426,24 +426,24 @@
         {
           "source": "Microsoft sign-in",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 41 ms"
+          "detail": "HTTP 200 in 72 ms"
         }
       ],
       "agree": "1/2 (primary blocked)",
       "type": "http",
       "geo": {
         "host": "outlook.office365.com",
-        "ip": "52.96.182.130",
-        "city": "Des Moines",
-        "region": "Iowa",
+        "ip": "52.96.156.66",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.601,
-        "lon": -93.609,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Microsoft Corporation",
         "asn": 8075,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621855
       }
     },
     {
@@ -451,7 +451,7 @@
       "name": "🌐 Google Workspace",
       "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
       "http_status": 200,
-      "latency_ms": 67,
+      "latency_ms": 61,
       "state": "ONLINE",
       "detail": "No active Google Workspace incidents",
       "sources": [
@@ -463,14 +463,14 @@
         {
           "source": "Gmail",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 310 ms"
+          "detail": "HTTP 200 in 319 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "google",
       "geo": {
         "host": "www.google.com",
-        "ip": "142.251.150.119",
+        "ip": "142.251.154.119",
         "city": "San Jose",
         "region": "California",
         "country": "United States",
@@ -480,7 +480,7 @@
         "network": "Google LLC",
         "asn": 15169,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621855
       }
     },
     {
@@ -488,7 +488,7 @@
       "name": "🟧 Amazon Web Services",
       "url": "https://health.aws.amazon.com/health/status",
       "http_status": 200,
-      "latency_ms": 342,
+      "latency_ms": 262,
       "state": "DEGRADED",
       "detail": "2 event(s): Multiple services UAE - Region Availability",
       "sources": [
@@ -500,24 +500,24 @@
         {
           "source": "AWS S3 endpoint",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 458 ms"
+          "detail": "HTTP 200 in 327 ms"
         }
       ],
       "agree": "official incident // service reachable",
       "type": "aws",
       "geo": {
         "host": "health.aws.amazon.com",
-        "ip": "44.216.189.46",
-        "city": "Washington",
-        "region": "District of Columbia",
+        "ip": "18.246.123.237",
+        "city": "Boardman",
+        "region": "Oregon",
         "country": "United States",
         "countryCode": "US",
-        "lat": 38.895,
-        "lon": -77.036,
-        "network": "Amazon Data Services Northern Virginia",
-        "asn": 14618,
+        "lat": 45.84,
+        "lon": -119.701,
+        "network": "Amazon.com, Inc.",
+        "asn": 16509,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621856
       }
     },
     {
@@ -525,7 +525,7 @@
       "name": "☁️ Cloudflare Edge",
       "url": "https://www.cloudflarestatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 112,
+      "latency_ms": 139,
       "state": "DEGRADED",
       "detail": "Partially Degraded Service",
       "sources": [
@@ -537,7 +537,7 @@
         {
           "source": "Cloudflare edge",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 56 ms"
+          "detail": "HTTP 200 in 53 ms"
         }
       ],
       "agree": "official incident // service reachable",
@@ -554,7 +554,7 @@
         "network": "Google LLC",
         "asn": 396982,
         "cdn": true,
-        "checked": 1797518794
+        "checked": 1797621856
       }
     },
     {
@@ -562,7 +562,7 @@
       "name": "📘 Facebook / Meta",
       "url": "https://metastatus.com/data/orgs.json",
       "http_status": 200,
-      "latency_ms": 90,
+      "latency_ms": 78,
       "state": "ONLINE",
       "detail": "No known issues across Meta products",
       "sources": [
@@ -574,24 +574,24 @@
         {
           "source": "Meta Graph API",
           "state": "ONLINE",
-          "detail": "HTTP 400 in 130 ms"
+          "detail": "HTTP 400 in 145 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "meta",
       "geo": {
         "host": "metastatus.com",
-        "ip": "18.172.134.5",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "52.85.132.51",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -599,7 +599,7 @@
       "name": "🧠 OpenAI API",
       "url": "https://status.openai.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 277,
+      "latency_ms": 280,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -611,7 +611,7 @@
         {
           "source": "OpenAI API",
           "state": "ONLINE",
-          "detail": "HTTP 401 in 107 ms"
+          "detail": "HTTP 401 in 156 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -628,7 +628,7 @@
         "network": "Vercel, Inc",
         "asn": 16509,
         "cdn": false,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -636,7 +636,7 @@
       "name": "💼 Slack",
       "url": "https://status.slack.com/api/v2.0.0/current",
       "http_status": 200,
-      "latency_ms": 235,
+      "latency_ms": 250,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -648,24 +648,24 @@
         {
           "source": "Slack API",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 121 ms"
+          "detail": "HTTP 200 in 111 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "slack",
       "geo": {
         "host": "status.slack.com",
-        "ip": "3.228.189.135",
+        "ip": "34.195.54.161",
         "city": "Washington",
         "region": "District of Columbia",
         "country": "United States",
         "countryCode": "US",
         "lat": 38.895,
         "lon": -77.036,
-        "network": "Amazon Data Services Northern Virginia",
+        "network": "Amazon Technologies Inc.",
         "asn": 14618,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -673,7 +673,7 @@
       "name": "📹 Zoom",
       "url": "https://status.zoom.us/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 451,
+      "latency_ms": 422,
       "state": "DEGRADED",
       "detail": "Partially Degraded Service",
       "sources": [
@@ -685,24 +685,24 @@
         {
           "source": "Zoom.us",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 118 ms"
+          "detail": "HTTP 200 in 125 ms"
         }
       ],
       "agree": "official incident // service reachable",
       "type": "statuspage",
       "geo": {
         "host": "status.zoom.us",
-        "ip": "54.192.55.89",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "52.85.132.91",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -710,7 +710,7 @@
       "name": "🐙 GitHub Pages / API",
       "url": "https://www.githubstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 186,
+      "latency_ms": 254,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -729,17 +729,17 @@
       "type": "statuspage",
       "geo": {
         "host": "www.githubstatus.com",
-        "ip": "3.170.103.31",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "18.155.173.22",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
-        "network": "Amazon Technologies Inc.",
+        "lat": 33.448,
+        "lon": -112.074,
+        "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -747,7 +747,7 @@
       "name": "💬 Discord Infra",
       "url": "https://discordstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 228,
+      "latency_ms": 257,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -759,24 +759,24 @@
         {
           "source": "Discord API",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 55 ms"
+          "detail": "HTTP 200 in 65 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "statuspage",
       "geo": {
         "host": "discordstatus.com",
-        "ip": "13.226.53.47",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "65.8.20.8",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
+        "lat": 33.448,
+        "lon": -112.074,
         "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -784,7 +784,7 @@
       "name": "👽 Reddit",
       "url": "https://www.redditstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 238,
+      "latency_ms": 215,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -796,24 +796,24 @@
         {
           "source": "Reddit.com",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 124 ms"
+          "detail": "HTTP 200 in 54 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "statuspage",
       "geo": {
         "host": "www.redditstatus.com",
-        "ip": "3.167.152.64",
-        "city": "Chicago",
-        "region": "Illinois",
+        "ip": "65.8.20.109",
+        "city": "Phoenix",
+        "region": "Arizona",
         "country": "United States",
         "countryCode": "US",
-        "lat": 41.85,
-        "lon": -87.65,
-        "network": "Amazon Technologies Inc.",
+        "lat": 33.448,
+        "lon": -112.074,
+        "network": "Amazon.com, Inc.",
         "asn": 16509,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -821,7 +821,7 @@
       "name": "🌊 DigitalOcean",
       "url": "https://status.digitalocean.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 89,
+      "latency_ms": 127,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -833,14 +833,14 @@
         {
           "source": "DigitalOcean API",
           "state": "ONLINE",
-          "detail": "HTTP 404 in 148 ms"
+          "detail": "HTTP 404 in 181 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "statuspage",
       "geo": {
         "host": "status.digitalocean.com",
-        "ip": "104.19.173.68",
+        "ip": "104.19.174.68",
         "city": "San Francisco",
         "region": "California",
         "country": "United States",
@@ -850,7 +850,7 @@
         "network": "Cloudflare, Inc.",
         "asn": 13335,
         "cdn": true,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     },
     {
@@ -858,7 +858,7 @@
       "name": "🛡️ HACKATNIGHT_CORE",
       "url": "https://hackatnight.com",
       "http_status": 200,
-      "latency_ms": 256,
+      "latency_ms": 215,
       "state": "ONLINE",
       "detail": "Page reachable (HTTP 200) // no status feed",
       "sources": [
@@ -872,7 +872,7 @@
       "type": "http",
       "geo": {
         "host": "hackatnight.com",
-        "ip": "185.199.111.153",
+        "ip": "185.199.109.153",
         "city": "San Francisco",
         "region": "California",
         "country": "United States",
@@ -882,7 +882,7 @@
         "network": "GitHub, Inc.",
         "asn": 54113,
         "cdn": false,
-        "checked": 1797518795
+        "checked": 1797621856
       }
     }
   ]
