@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:59:05Z",
+  "updated": "2026-12-18T01:57:52Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,29 @@
   ],
   "items": [
     {
+      "id": "ICSA-26-351-09",
+      "source": "ICS",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "vendor": "Tycon Systems",
+      "product": "",
+      "date": "2026-12-18",
+      "severity": "CRITICAL",
+      "cvss": 10.0,
+      "cves": 6,
+      "sectors": "Communications, Energy, Water and Wastewater Systems",
+      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
       "id": "ICSMA-26-351-02",
       "source": "ICS-MED",
       "title": "Oxford Instruments Imaris Viewer",
@@ -94,29 +117,6 @@
         "regions": [],
         "hq": [
           "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-351-09",
-      "source": "ICS",
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "vendor": "Tycon Systems",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "CRITICAL",
-      "cvss": 10.0,
-      "cves": 6,
-      "sectors": "Communications, Energy, Water and Wastewater Systems",
-      "summary": "Deployed: Worldwide. Vendor HQ: United States.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "US"
         ],
         "basis": "Deployment areas"
       }
