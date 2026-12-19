@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:57:56Z",
+  "updated": "2026-12-19T01:53:44Z",
   "sources": [
     {
       "id": "KEV",
@@ -73,6 +73,202 @@
           "US"
         ],
         "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "CVE-2026-155117",
+      "source": "KEV",
+      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-155112",
+      "source": "KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-155111",
+      "source": "KEV",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-152079",
+      "source": "KEV",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "date": "2026-12-18",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-152070",
+      "source": "KEV",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "date": "2026-12-18",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-146888",
+      "source": "KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-146879",
+      "source": "KEV",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-146868",
+      "source": "KEV",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to i",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-146859",
+      "source": "KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper h",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-146857",
+      "source": "KEV",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date": "2026-12-18",
+      "due": "2026-12-21",
+      "severity": "EXPLOITED",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful explo",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
       }
     },
     {
@@ -818,126 +1014,6 @@
       }
     },
     {
-      "id": "CVE-2026-58072",
-      "source": "KEV",
-      "title": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CH"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-41225",
-      "source": "KEV",
-      "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-145705",
-      "source": "KEV",
-      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-142383",
-      "source": "KEV",
-      "title": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "vendor": "Fortinet",
-      "product": "FortiWeb",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-131524",
-      "source": "KEV",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "vendor": "Cisco",
-      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall T",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-120017",
-      "source": "KEV",
-      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "DE"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
       "id": "CVE-2026-118740",
       "source": "MSRC",
       "title": "Aspire Security Feature Bypass Vulnerability",
@@ -954,80 +1030,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2025-54249",
-      "source": "KEV",
-      "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "date": "2026-12-16",
-      "due": "2026-12-30",
-      "severity": "EXPLOITED",
-      "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2025-46337",
-      "source": "KEV",
-      "title": "ADOdb SQL Injection Vulnerability",
-      "vendor": "ADOdb",
-      "product": "ADOdb",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2025-4576",
-      "source": "KEV",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2025-4388",
-      "source": "KEV",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
