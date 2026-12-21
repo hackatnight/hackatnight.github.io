@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:11:48Z",
+  "updated": "2026-12-21T18:03:32Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,63 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1292",
+      "source": "CCCS",
+      "title": "ConnectWise security advisory (AV26-1292)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-21",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1292 Date: December 21, 2026 As of December 19, 2026, ConnectWise is affected by a vulnerability in the following products: R1Soft Server Backup Manager Prior to 6.18.8.275 R1Soft Linux Server Backup Agent Prior to 6.18.8.275 R1Soft Windows Server Backup Agent",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1291",
+      "source": "CCCS",
+      "title": "Red Hat security advisory (AV26-1291)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-21",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1291 Date: December 21, 2026 As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products: AWS Load Balancer Operator All versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1290",
+      "source": "CCCS",
+      "title": "IBM security advisory (AV26-1290)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-21",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1290 Date: December 21, 2026 As of December 17, 2026, IBM is affected by vulnerabilities in the following products: SDK, Java Technology Edition Prior to or equal to 7.1.5.33 Prior to or equal to 8.0.8.75 WebSphere Extreme Scale Prior to or equal to 8.6.2.2 Th",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "ICSA-26-351-09",
       "source": "ICS",
@@ -357,25 +414,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial Number: AV26-1285 Date: December 18, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch 5c Prior to Australia Patc",
       "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1284",
-      "source": "CCCS",
-      "title": "Progress security advisory (AV26-1284)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1284 Date: December 18, 2026 As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product: Flowmon Prior to 12.5.12 Prior to 13.0.17 Prior to 13.1.6 The Cyber Centre encourages users and administrators to review the provid",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -919,44 +957,6 @@
       }
     },
     {
-      "id": "AV26-1283",
-      "source": "CCCS",
-      "title": "Tenable security advisory (AV26-1283)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1283 Date: December 17, 2026 As of December 17, 2026, Tenable is affected by vulnerabilities in the following product: Security Center Prior to 6.8.0 Prior to 6.9.1 Prior to 6.10.0 The Cyber Centre encourages users and administrators to review the provided web",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1282",
-      "source": "CCCS",
-      "title": "Zimbra security advisory (AV26-1282)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-17",
-      "severity": "ADVISORY",
-      "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the pro",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "NCSC",
       "source": "NCSC",
       "title": "Supporting the UK through the migration to post-quantum cryptography",
@@ -1374,25 +1374,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
@@ -1412,13 +1393,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1438,6 +1419,25 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
