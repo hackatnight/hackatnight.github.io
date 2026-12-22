@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:11:33Z",
+  "updated": "2026-12-22T20:56:41Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,9 +53,85 @@
   ],
   "items": [
     {
+      "id": "CVE-2026-145459",
+      "source": "KEV",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "date": "2026-12-22",
+      "due": "2026-12-25",
+      "severity": "EXPLOITED",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-138442",
+      "source": "KEV",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "date": "2026-12-22",
+      "due": "2026-12-25",
+      "severity": "EXPLOITED",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "AV26-1296",
+      "source": "CCCS",
+      "title": "Webmin security advisory (AV26-1296)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-22",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1296 Date: December 22, 2026 As of December 21, 2026, webmin is affected by a vulnerability in the following products: webmin Prior to or equal to 2.680 Usermin Prior to or equal to 2.580 The Cyber Centre encourages users and administrators to review the provi",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1295",
+      "source": "CCCS",
+      "title": "Samba security advisory (AV26-1295)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-22",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1295 Date: December 22, 2026 As of December 22, 2026, Samba is affected by a vulnerability in the following product: Samba Prior to 4.25.4 Prior to 4.24.11 Prior to 4.23.15 Prior to 4.22 The Cyber Centre encourages users and administrators to review the provid",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
       "id": "AV26-1294",
       "source": "CCCS",
-      "title": "Apple security advisory (AV26-1294)",
+      "title": "Apple security advisory (AV26-1294) - Update 1",
       "vendor": "",
       "product": "",
       "date": "2026-12-22",
@@ -81,6 +157,25 @@
       "severity": "EXPLOITED",
       "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX",
       "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1285",
+      "source": "CCCS",
+      "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-22",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 Updated: December 22, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -276,7 +371,7 @@
       "date": "2026-12-18",
       "due": "2027-01-01",
       "severity": "EXPLOITED",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
       "geo": {
         "worldwide": true,
@@ -383,63 +478,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "AV26-1289",
-      "source": "CCCS",
-      "title": "SonicWall security advisory (AV26-1289)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) The Cyber Centre encourages users and administrators to review t",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1288",
-      "source": "CCCS",
-      "title": "Spring security advisory (AV26-1288)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1288 Date: December 18, 2026 As of November 23, 2026, Spring is affected by a vulnerability in the following products: Spring AI Prior to 2.1.1 Prior to 2.0.4 Spring Data Elasticsearch Prior to 6.0.9 Prior to 6.1.3 Spring Data Integration Prior to 7.2.1 Prior ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1287",
-      "source": "CCCS",
-      "title": "Google security advisory (AV26-1287)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The Cyber Centre encourages users and",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -973,44 +1011,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-86934",
-      "source": "KEV",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-58073",
-      "source": "KEV",
-      "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "date": "2026-12-16",
-      "due": "2026-12-19",
-      "severity": "EXPLOITED",
-      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CH"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
       }
     },
     {
