@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:13:59Z",
+  "updated": "2026-12-22T15:11:33Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,44 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1294",
+      "source": "CCCS",
+      "title": "Apple security advisory (AV26-1294)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-22",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1293",
+      "source": "CCCS",
+      "title": "Trellix security advisory (AV26-1293)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-22",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CISCO",
       "source": "CISCO",
@@ -395,44 +433,6 @@
       "severity": "ADVISORY",
       "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The Cyber Centre encourages users and",
       "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1286",
-      "source": "CCCS",
-      "title": "Nodejs security advisory (AV26-1286)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1286 Date: December 18, 2026 As of December 17, 2026, Nodejs is affected by a vulnerability in the following product: node.js Prior to v26.15.1 Prior to 27.0.0-alpha.0.4.0 The Cyber Centre encourages users and administrators to review the provided web links an",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1285",
-      "source": "CCCS",
-      "title": "ServiceNow security advisory (AV26-1285)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch 5c Prior to Australia Patc",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
       "geo": {
         "worldwide": false,
         "countries": [
