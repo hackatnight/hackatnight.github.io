@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:54:31Z",
+  "updated": "2026-12-23T14:33:41Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,25 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1297",
+      "source": "CCCS",
+      "title": "TeamViewer security advisory (AV26-1297)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1297 Date: December 23, 2026 As of December 22, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Host (Linux) Prior to 15.85.6 Prior t",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-145459",
       "source": "KEV",
@@ -478,25 +497,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "AV26-1281",
-      "source": "CCCS",
-      "title": "Acronis security advisory (AV26-1281) - Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1281 Date: December 17, 2026 Updated: December 18, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel &amp; WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
