@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:33:41Z",
+  "updated": "2026-12-23T20:22:00Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,177 @@
     }
   ],
   "items": [
+    {
+      "id": "ICSA-26-349-02",
+      "source": "ICS",
+      "title": "Mitsubishi Electric GX Works3",
+      "vendor": "Mitsubishi Electric",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "HIGH",
+      "cvss": 8.8,
+      "cves": 1,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Japan.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "JP"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "CVE-2026-156442",
+      "source": "KEV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "date": "2026-12-23",
+      "due": "2026-12-26",
+      "severity": "EXPLOITED",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-156441",
+      "source": "KEV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "date": "2026-12-23",
+      "due": "2026-12-26",
+      "severity": "EXPLOITED",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-144980",
+      "source": "KEV",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "date": "2026-12-23",
+      "due": "2026-12-26",
+      "severity": "EXPLOITED",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-125615",
+      "source": "KEV",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "date": "2026-12-23",
+      "due": "2026-12-26",
+      "severity": "EXPLOITED",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "AV26-1301",
+      "source": "CCCS",
+      "title": "MongoDB security advisory (AV26-1301)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1301 Date: December 23, 2026 As of December 22, 2026, MongoDB is affected by a vulnerability in the following product: Ops Manager Prior to or equal to 8.0.29 Prior to or equal to 9.0.3 The Cyber Centre encourages users and administrators to review the provide",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1300",
+      "source": "CCCS",
+      "title": "Adobe security advisory (AV26-1300)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1300 Date: December 23, 2026 As of December 22, 2026, Adobe is affected by a vulnerability in the following products: Adobe Experience Manager 6.5 Prior to or equal to Service Pack 26 Hotfix for GRANITE -77606 Adobe Experience Manager 6.5 LTS Prior to or equal",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1299",
+      "source": "CCCS",
+      "title": "PHP Group security advisory (AV26-1299)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1298",
+      "source": "CCCS",
+      "title": "HPE security advisory (AV26-1298)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1298 Date: December 23, 2026 As of December 18, 2026, Hewlett Packard Enterprise (HPE) is affected by a vulnerability in the following product: HPE Integrated Lights-Out Prior to or equal to 1.25.02 Prior to or equal to 1.79 Prior to or equal to 3.22 The Cyber",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "AV26-1297",
       "source": "CCCS",
@@ -221,63 +392,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "AV26-1292",
-      "source": "CCCS",
-      "title": "ConnectWise security advisory (AV26-1292)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-21",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1292 Date: December 21, 2026 As of December 19, 2026, ConnectWise is affected by a vulnerability in the following products: R1Soft Server Backup Manager Prior to 6.18.8.275 R1Soft Linux Server Backup Agent Prior to 6.18.8.275 R1Soft Windows Server Backup Agent",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1291",
-      "source": "CCCS",
-      "title": "Red Hat security advisory (AV26-1291)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-21",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1291 Date: December 21, 2026 As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products: AWS Load Balancer Operator All versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1290",
-      "source": "CCCS",
-      "title": "IBM security advisory (AV26-1290)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-21",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1290 Date: December 21, 2026 As of December 17, 2026, IBM is affected by vulnerabilities in the following products: SDK, Java Technology Edition Prior to or equal to 7.1.5.33 Prior to or equal to 8.0.8.75 WebSphere Extreme Scale Prior to or equal to 8.6.2.2 Th",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -477,45 +591,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-146857",
-      "source": "KEV",
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful explo",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "AV26-1227",
-      "source": "CCCS",
-      "title": "Mitel security advisory (AV26-1227) – Update 2",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-18",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1227 Date: December 3, 2026 Updated: December 18, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equa",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -749,44 +824,6 @@
       }
     },
     {
-      "id": "CVE-2026-154269",
-      "source": "KEV",
-      "title": "Drupal Core Missing Authorization Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "date": "2026-12-17",
-      "due": "2026-12-20",
-      "severity": "EXPLOITED",
-      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that shou",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-151754",
-      "source": "KEV",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "date": "2026-12-17",
-      "due": "2026-12-20",
-      "severity": "EXPLOITED",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the app",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
       "id": "CVE-2026-139928",
       "source": "MSRC",
       "title": "Microsoft Exchange Online Spoofing Vulnerability",
@@ -822,24 +859,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-133146",
-      "source": "KEV",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "date": "2026-12-17",
-      "due": "2026-12-20",
-      "severity": "EXPLOITED",
-      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
@@ -1148,29 +1167,6 @@
       "sectors": "Critical Manufacturing, Energy",
       "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "hq": [
-          "DE"
-        ],
-        "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "ICSA-26-349-15",
-      "source": "ICS",
-      "title": "Siemens SIMATIC S7-1500",
-      "vendor": "Siemens",
-      "product": "",
-      "date": "2026-12-15",
-      "severity": "HIGH",
-      "cvss": 7.5,
-      "cves": 2,
-      "sectors": "Critical Manufacturing",
-      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "geo": {
         "worldwide": true,
         "countries": [],
