@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:22:00Z",
+  "updated": "2026-12-24T00:35:57Z",
   "sources": [
     {
       "id": "KEV",
@@ -127,6 +127,25 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-142748",
+      "source": "MSRC",
+      "title": ".NET Framework Remote Code Execution Vulnerability",
+      "vendor": "Microsoft",
+      "product": "",
+      "date": "2026-12-23",
+      "severity": "CVE",
+      "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Custo",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
@@ -1030,25 +1049,6 @@
         ],
         "regions": [],
         "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "CVE-2026-118740",
-      "source": "MSRC",
-      "title": "Aspire Security Feature Bypass Vulnerability",
-      "vendor": "Microsoft",
-      "product": "",
-      "date": "2026-12-16",
-      "severity": "CVE",
-      "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ (products deployed worldwide)"
       }
     },
     {
