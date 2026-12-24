@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:36:22Z",
+  "updated": "2026-12-24T20:25:09Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,44 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1303",
+      "source": "CCCS",
+      "title": "Grafana security advisory (AV26-1303)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-24",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1303 Date: December 24, 2026 As of December 22, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.18 Prior to 13.0.16 Prior to 13.1.13 Prior to 13.2.9 Prior to 13.3.4 Prior to 13.4.1 Grafana OSS Prior to 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1302",
+      "source": "CCCS",
+      "title": "Tanium security advisory (AV26-1302)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-24",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1302 Date: December 24, 2026 As of December 21, 2026, Tanium is affected by vulnerabilities in the following products: Cloud Workloads Prior to 1.0.791 Endpoint Configuration Toolset Solution Prior to 1.59.57 Prior to 1.71.25 Prior to 1.71.35 Prior to 1.83.17 ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "ICSA-26-349-02",
       "source": "ICS",
@@ -319,25 +357,6 @@
       }
     },
     {
-      "id": "AV26-1295",
-      "source": "CCCS",
-      "title": "Samba security advisory (AV26-1295)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-22",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1295 Date: December 22, 2026 As of December 22, 2026, Samba is affected by a vulnerability in the following product: Samba Prior to 4.25.4 Prior to 4.24.11 Prior to 4.23.15 Prior to 4.22 The Cyber Centre encourages users and administrators to review the provid",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "AV26-1294",
       "source": "CCCS",
       "title": "Apple security advisory (AV26-1294) - Update 1",
@@ -347,25 +366,6 @@
       "severity": "EXPLOITED",
       "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3",
       "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1293",
-      "source": "CCCS",
-      "title": "Trellix security advisory (AV26-1293)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-22",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
       "geo": {
         "worldwide": false,
         "countries": [

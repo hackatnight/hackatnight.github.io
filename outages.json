@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24 14:35:53 UTC",
+  "lastUpdated": "2026-12-24 20:24:40 UTC",
   "summary": "22/24 NODES NOMINAL",
   "services": [
     {
@@ -7,7 +7,7 @@
       "name": "📡 Frontier Fiber (FL ISP)",
       "url": "https://frontier.com/helpcenter/categories/internet/troubleshooting/service-status",
       "http_status": 200,
-      "latency_ms": 838,
+      "latency_ms": 1098,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -26,17 +26,17 @@
       "type": "radar:5650",
       "geo": {
         "host": "frontier.com",
-        "ip": "23.36.92.198",
-        "city": "Phoenix",
-        "region": "Arizona",
+        "ip": "23.7.36.194",
+        "city": "Atlanta",
+        "region": "Georgia",
         "country": "United States",
         "countryCode": "US",
-        "lat": 33.448,
-        "lon": -112.074,
+        "lat": 33.749,
+        "lon": -84.388,
         "network": "Akamai Technologies, Inc.",
         "asn": 16625,
         "cdn": true,
-        "checked": 1798057310
+        "checked": 1798143900
       }
     },
     {
@@ -44,7 +44,7 @@
       "name": "📡 Comcast / Xfinity (FL ISP)",
       "url": "https://www.xfinity.com/support/status",
       "http_status": 200,
-      "latency_ms": 1290,
+      "latency_ms": 980,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -81,7 +81,7 @@
       "name": "📡 Spectrum / Charter (FL ISP)",
       "url": "https://www.spectrum.net/support/internet/outage",
       "http_status": 200,
-      "latency_ms": 2235,
+      "latency_ms": 1658,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -118,7 +118,7 @@
       "name": "📡 AT&T Fiber (FL ISP)",
       "url": "https://www.att.com/outages/",
       "http_status": 200,
-      "latency_ms": 837,
+      "latency_ms": 850,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -155,7 +155,7 @@
       "name": "📶 T-Mobile 5G Home ISP",
       "url": "https://www.t-mobile.com/support/coverage",
       "http_status": 200,
-      "latency_ms": 1751,
+      "latency_ms": 953,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -174,17 +174,17 @@
       "type": "radar:21928",
       "geo": {
         "host": "www.t-mobile.com",
-        "ip": "173.223.234.151",
-        "city": "Los Angeles",
-        "region": "California",
+        "ip": "23.1.105.147",
+        "city": "Atlanta",
+        "region": "Georgia",
         "country": "United States",
         "countryCode": "US",
-        "lat": 34.052,
-        "lon": -118.244,
+        "lat": 33.749,
+        "lon": -84.388,
         "network": "Akamai Technologies, Inc.",
         "asn": 20940,
         "cdn": true,
-        "checked": 1798057310
+        "checked": 1798143900
       }
     },
     {
@@ -192,7 +192,7 @@
       "name": "📡 Verizon 5G / Fios ISP",
       "url": "https://www.verizon.com/support/check-network-status/",
       "http_status": 200,
-      "latency_ms": 2206,
+      "latency_ms": 1559,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -229,7 +229,7 @@
       "name": "📡 CenturyLink / Quantum (FL)",
       "url": "https://www.quantumfiber.com",
       "http_status": 200,
-      "latency_ms": 1524,
+      "latency_ms": 932,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -258,7 +258,7 @@
         "network": "Sectionanycast",
         "asn": 136133,
         "cdn": false,
-        "checked": 1798057310
+        "checked": 1798143900
       }
     },
     {
@@ -266,7 +266,7 @@
       "name": "📡 Hotwire Fision (FL Fiber)",
       "url": "https://gethotwired.com",
       "http_status": 200,
-      "latency_ms": 806,
+      "latency_ms": 791,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -295,7 +295,7 @@
         "network": "Cloudflare, Inc.",
         "asn": 13335,
         "cdn": true,
-        "checked": 1798057310
+        "checked": 1798143901
       }
     },
     {
@@ -303,7 +303,7 @@
       "name": "🛰️ Starlink Satellite ISP",
       "url": "https://www.starlink.com",
       "http_status": 200,
-      "latency_ms": 959,
+      "latency_ms": 706,
       "state": "ONLINE",
       "detail": "No network disruptions (Cloudflare Radar)",
       "sources": [
@@ -332,7 +332,7 @@
         "network": "Fastly, Inc.",
         "asn": 54113,
         "cdn": true,
-        "checked": 1798057310
+        "checked": 1798143901
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "🟦 Microsoft Azure",
       "url": "https://azure.status.microsoft/en-us/status",
       "http_status": 200,
-      "latency_ms": 45,
+      "latency_ms": 134,
       "state": "ONLINE",
       "detail": "No active Azure incidents",
       "sources": [
@@ -352,24 +352,24 @@
         {
           "source": "Azure management API",
           "state": "ONLINE",
-          "detail": "HTTP 400 in 35 ms"
+          "detail": "HTTP 400 in 34 ms"
         }
       ],
       "agree": "2/2 agree",
       "type": "azure",
       "geo": {
         "host": "azure.status.microsoft",
-        "ip": "172.178.195.168",
-        "city": "San Jose",
-        "region": "California",
+        "ip": "72.152.160.52",
+        "city": "Dulles",
+        "region": "Virginia",
         "country": "United States",
         "countryCode": "US",
-        "lat": 37.339,
-        "lon": -121.895,
-        "network": "Microsoft Corporation",
+        "lat": 38.965,
+        "lon": -77.446,
+        "network": "ASM ADSL CBB",
         "asn": 8075,
-        "cdn": true,
-        "checked": 1798057310
+        "cdn": false,
+        "checked": 1798143901
       }
     },
     {
@@ -377,7 +377,7 @@
       "name": "📧 Microsoft Outlook",
       "url": "https://portal.office.com/servicestatus",
       "http_status": 200,
-      "latency_ms": 83,
+      "latency_ms": 1889,
       "state": "ONLINE",
       "detail": "Page reachable (HTTP 200) // no status feed",
       "sources": [
@@ -389,7 +389,7 @@
         {
           "source": "Microsoft sign-in",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 25 ms"
+          "detail": "HTTP 200 in 105 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -414,7 +414,7 @@
       "name": "🔄 MS Exchange Online",
       "url": "https://outlook.office365.com/owa/healthcheck.htm",
       "http_status": 417,
-      "latency_ms": 134,
+      "latency_ms": 327,
       "state": "ONLINE",
       "detail": "Microsoft sign-in reachable // Blocked by site (HTTP 417) // can't verify",
       "sources": [
@@ -426,7 +426,7 @@
         {
           "source": "Microsoft sign-in",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 200 ms"
+          "detail": "HTTP 200 in 134 ms"
         }
       ],
       "agree": "1/2 (primary blocked)",
@@ -451,7 +451,7 @@
       "name": "🌐 Google Workspace",
       "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
       "http_status": 200,
-      "latency_ms": 101,
+      "latency_ms": 31,
       "state": "ONLINE",
       "detail": "No active Google Workspace incidents",
       "sources": [
@@ -463,7 +463,7 @@
         {
           "source": "Gmail",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 252 ms"
+          "detail": "HTTP 200 in 155 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -488,7 +488,7 @@
       "name": "🟧 Amazon Web Services",
       "url": "https://health.aws.amazon.com/health/status",
       "http_status": 200,
-      "latency_ms": 181,
+      "latency_ms": 124,
       "state": "DEGRADED",
       "detail": "2 event(s): Multiple services UAE - Region Availability",
       "sources": [
@@ -500,7 +500,7 @@
         {
           "source": "AWS S3 endpoint",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 309 ms"
+          "detail": "HTTP 200 in 266 ms"
         }
       ],
       "agree": "official incident // service reachable",
@@ -525,7 +525,7 @@
       "name": "☁️ Cloudflare Edge",
       "url": "https://www.cloudflarestatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 161,
+      "latency_ms": 85,
       "state": "DEGRADED",
       "detail": "Partially Degraded Service",
       "sources": [
@@ -537,7 +537,7 @@
         {
           "source": "Cloudflare edge",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 27 ms"
+          "detail": "HTTP 200 in 53 ms"
         }
       ],
       "agree": "official incident // service reachable",
@@ -562,7 +562,7 @@
       "name": "📘 Facebook / Meta",
       "url": "https://metastatus.com/data/orgs.json",
       "http_status": 200,
-      "latency_ms": 109,
+      "latency_ms": 119,
       "state": "ONLINE",
       "detail": "No known issues across Meta products",
       "sources": [
@@ -574,7 +574,7 @@
         {
           "source": "Meta Graph API",
           "state": "ONLINE",
-          "detail": "HTTP 400 in 90 ms"
+          "detail": "HTTP 400 in 116 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -599,7 +599,7 @@
       "name": "🧠 OpenAI API",
       "url": "https://status.openai.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 248,
+      "latency_ms": 215,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -611,7 +611,7 @@
         {
           "source": "OpenAI API",
           "state": "ONLINE",
-          "detail": "HTTP 401 in 111 ms"
+          "detail": "HTTP 401 in 139 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -636,7 +636,7 @@
       "name": "💼 Slack",
       "url": "https://status.slack.com/api/v2.0.0/current",
       "http_status": 200,
-      "latency_ms": 264,
+      "latency_ms": 389,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -648,7 +648,7 @@
         {
           "source": "Slack API",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 48 ms"
+          "detail": "HTTP 200 in 61 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -673,7 +673,7 @@
       "name": "📹 Zoom",
       "url": "https://status.zoom.us/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 390,
+      "latency_ms": 330,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -685,7 +685,7 @@
         {
           "source": "Zoom.us",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 81 ms"
+          "detail": "HTTP 200 in 145 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -710,7 +710,7 @@
       "name": "🐙 GitHub Pages / API",
       "url": "https://www.githubstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 158,
+      "latency_ms": 260,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -722,7 +722,7 @@
         {
           "source": "GitHub.com",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 93 ms"
+          "detail": "HTTP 200 in 79 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -747,7 +747,7 @@
       "name": "💬 Discord Infra",
       "url": "https://discordstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 259,
+      "latency_ms": 166,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -759,7 +759,7 @@
         {
           "source": "Discord API",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 36 ms"
+          "detail": "HTTP 200 in 54 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -784,7 +784,7 @@
       "name": "👽 Reddit",
       "url": "https://www.redditstatus.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 215,
+      "latency_ms": 138,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -796,7 +796,7 @@
         {
           "source": "Reddit.com",
           "state": "ONLINE",
-          "detail": "HTTP 200 in 25 ms"
+          "detail": "HTTP 200 in 69 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -821,7 +821,7 @@
       "name": "🌊 DigitalOcean",
       "url": "https://status.digitalocean.com/api/v2/status.json",
       "http_status": 200,
-      "latency_ms": 116,
+      "latency_ms": 118,
       "state": "ONLINE",
       "detail": "All Systems Operational",
       "sources": [
@@ -833,7 +833,7 @@
         {
           "source": "DigitalOcean API",
           "state": "ONLINE",
-          "detail": "HTTP 404 in 92 ms"
+          "detail": "HTTP 404 in 78 ms"
         }
       ],
       "agree": "2/2 agree",
@@ -858,7 +858,7 @@
       "name": "🛡️ HACKATNIGHT_CORE",
       "url": "https://hackatnight.com",
       "http_status": 200,
-      "latency_ms": 410,
+      "latency_ms": 399,
       "state": "ONLINE",
       "detail": "Page reachable (HTTP 200) // no status feed",
       "sources": [
