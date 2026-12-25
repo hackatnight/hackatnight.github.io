@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:29:56Z",
+  "updated": "2026-12-25T06:48:28Z",
   "sources": [
     {
       "id": "KEV",
@@ -613,6 +613,29 @@
       }
     },
     {
+      "id": "ICSMA-26-351-02",
+      "source": "ICS-MED",
+      "title": "Oxford Instruments Imaris Viewer",
+      "vendor": "Oxford Instruments",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "HIGH",
+      "cvss": 7.8,
+      "cves": 2,
+      "sectors": "Healthcare and Public Health",
+      "summary": "Deployed: Worldwide. Vendor HQ: United Kingdom.",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "GB"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
       "id": "ICSMA-26-351-01",
       "source": "ICS-MED",
       "title": "OFFIS DCMTK",
@@ -648,6 +671,29 @@
       "sectors": "Communications, Critical Manufacturing",
       "summary": "Deployed: Worldwide. Vendor HQ: China.",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "CN"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-351-07",
+      "source": "ICS",
+      "title": "Tenda Technology Co. HG15",
+      "vendor": "Tenda Technology Co.",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 2,
+      "sectors": "Communications, Information Technology",
+      "summary": "Deployed: Worldwide. Vendor HQ: China.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
       "geo": {
         "worldwide": true,
         "countries": [],
@@ -769,6 +815,29 @@
         "regions": [],
         "hq": [
           "US"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-351-01",
+      "source": "ICS",
+      "title": "Crebri Technologies ERP",
+      "vendor": "Crebri Technologies",
+      "product": "",
+      "date": "2026-12-17",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "cves": 1,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: India.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "IN"
         ],
         "basis": "Deployment areas"
       }
@@ -1052,6 +1121,29 @@
       "sectors": "Critical Manufacturing",
       "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "hq": [
+          "DE"
+        ],
+        "basis": "Deployment areas"
+      }
+    },
+    {
+      "id": "ICSA-26-349-17",
+      "source": "ICS",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "vendor": "Siemens",
+      "product": "",
+      "date": "2026-12-15",
+      "severity": "HIGH",
+      "cvss": 8.6,
+      "cves": 5,
+      "sectors": "Critical Manufacturing",
+      "summary": "Deployed: Worldwide. Vendor HQ: Germany.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "geo": {
         "worldwide": true,
         "countries": [],
