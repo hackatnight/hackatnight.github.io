@@ -944,7 +944,7 @@
     <div class="sub7-titlebar">
       <div class="win-glyphs">
         <span>&raquo;</span>
-        <span id="titleVersionBadge">[v.2.18.0]</span>
+        <span id="titleVersionBadge">[v.2.18.1]</span>
       </div>
       <div id="titleCenterText">H@N</div>
       <div class="win-glyphs">
@@ -989,7 +989,7 @@
           <div><strong>NODE:</strong> HACKATNIGHT_HQ</div>
           <div><strong>LOC:</strong> H@N_HQ_FL</div>
           <div><strong>OP:</strong> gr33n</div>
-          <div><strong>BUILD:</strong> <span id="sideVer">v.2.18.0</span></div>
+          <div><strong>BUILD:</strong> <span id="sideVer">v.2.18.1</span></div>
         </div>
       </aside>
 
@@ -1342,7 +1342,7 @@
     <!-- SPLIT BOTTOM STATUS BAR -->
     <div class="sub7-statusbar">
       <div class="status-pill" id="statusPill">- online -</div>
-      <div class="status-msg" id="statusMsg">ready for action. [v.2.18.0]</div>
+      <div class="status-msg" id="statusMsg">ready for action. [v.2.18.1]</div>
     </div>
     <!-- DATA CREDITS (smallest text, very bottom of the page) -->
     <div class="data-credits">
@@ -1375,7 +1375,7 @@
        01 // SITE_CONFIG — GLOBAL VERSION, BACKEND URL & OPERATOR SETTINGS
        ========================================================================= */
     const SITE_CONFIG = {
-      APP_VERSION: "v.2.18.0",
+      APP_VERSION: "v.2.18.1",
       BACKEND_URL: "https://script.google.com/macros/s/AKfycbwjIa-86sZJdIEaH2B33IJAq5C1fv8k55KLur_NLZ_jZIIyMSHSWklse0K5P4blisuG/exec",
       PUBLIC_USER: "hackatnight",
       HQ: { lat: 27.8, lon: -81.7, label: "HQ // H@N_HQ_FL" }
@@ -1440,6 +1440,7 @@
 
     // Used strictly after a successful Sheet fetch to auto-sync any new version tags into the Changelog tab
     const LOCAL_RELEASES_MANIFEST = [
+      { Date: "2026-12-26", Version: "v.2.18.1", Project: "H@N UI", Summary: "Boot screen clips re-encoded at a lower bitrate: a much smaller download, same length and sound.", Tag: "🔵 UPDATE" },
       { Date: "2026-12-26", Version: "v.2.18.0", Project: "H@N UI", Summary: "Boot screen: a short cinematic intro (an eagle owl steals a server from the H@N data center) plays once per visit, muted, with sound and skip buttons; skipped for reduced-motion and data-saver browsers. Add ?boot=1 to the address to replay it.", Tag: "🟢 FEAT" },
       { Date: "2026-11-14", Version: "v.2.17.1", Project: "H@N Core", Summary: "Triage control center in the Bug_Triage sheet tab: edit, add (IDs fill in), hide or remove (archived) issues; show/hide the board, pause new reports, board note, item limit. Chat_Log gets a Remove checkbox too.", Tag: "🟢 FEAT" },
       { Date: "2026-11-14", Version: "v.2.17.0", Project: "H@N Core", Summary: "Chat control center in the Chat_Log sheet tab: edit, hide or delete messages and the live chat updates; pinned MOD message (on/off checkbox); open/close chat; slow mode; banned names; post as MOD.", Tag: "🟢 FEAT" },
