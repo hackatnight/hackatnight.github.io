@@ -880,12 +880,71 @@
 </head>
 <body>
 
+  <!-- BOOT SCREEN: the owl intro (boot/owl_boot_*.mp4) plays once per browser session, muted, skippable (button or Esc).
+       Skipped for reduced-motion and data-saver browsers; ?boot=1 replays it. -->
+  <style>
+    html.booting, html.booting body { overflow: hidden; }
+    #bootScreen { position: fixed; inset: 0; z-index: 100000; background: #000; display: flex; align-items: center; justify-content: center; transition: opacity .7s ease; }
+    #bootScreen[hidden] { display: none; }
+    #bootScreen.fade { opacity: 0; pointer-events: none; }
+    #bootScreen video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+    .boot-ui { position: absolute; right: 18px; bottom: 18px; display: flex; gap: 8px; }
+    .boot-ui button { font: 700 11px/1 "Consolas", "Lucida Console", monospace; letter-spacing: .14em; text-transform: uppercase; color: #cfe0ff; background: rgba(0,0,0,.55); border: 1px solid rgba(124,168,232,.7); padding: 9px 13px; cursor: pointer; opacity: .85; }
+    .boot-ui button:hover, .boot-ui button:focus-visible { opacity: 1; background: rgba(4,60,130,.75); outline: none; }
+  </style>
+  <div id="bootScreen" hidden>
+    <video id="bootVideo" muted playsinline preload="auto" aria-label="H@N boot intro"></video>
+    <div class="boot-ui">
+      <button type="button" id="bootSound" title="Turn the sound on">&#128263; Sound</button>
+      <button type="button" id="bootSkip" title="Skip the intro (Esc)">Skip &#9656;</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var el = document.getElementById("bootScreen"), v = document.getElementById("bootVideo");
+      var KEY = "han_boot_seen", seen = false;
+      try { seen = sessionStorage.getItem(KEY) === "1"; } catch (_) {}
+      var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var save = navigator.connection && navigator.connection.saveData;
+      var force = /[?&]boot=1/.test(location.search);
+      if (!force && (seen || reduce || save || !v.canPlayType || !v.canPlayType("video/mp4"))) { el.remove(); return; }
+      try { sessionStorage.setItem(KEY, "1"); } catch (_) {}
+      var small = Math.min(screen.width, screen.height) < 600 || window.innerWidth < 700;
+      v.src = small ? "boot/owl_boot_480p.mp4" : "boot/owl_boot_720p.mp4";
+      el.hidden = false;
+      document.documentElement.classList.add("booting");
+      var done = false;
+      function end() {
+        if (done) return;
+        done = true;
+        el.classList.add("fade");
+        try { v.pause(); } catch (_) {}
+        setTimeout(function () { el.remove(); document.documentElement.classList.remove("booting"); }, 750);
+      }
+      v.addEventListener("ended", end);
+      v.addEventListener("error", end);
+      document.getElementById("bootSkip").addEventListener("click", end);
+      var snd = document.getElementById("bootSound");
+      snd.addEventListener("click", function () {
+        v.muted = !v.muted;
+        snd.innerHTML = (v.muted ? "&#128263;" : "&#128266;") + " Sound";
+      });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") end(); });
+      // Safety nets: nothing playable within 8 s, or no end within 45 s -> show the site
+      var stall = setTimeout(function () { if (v.readyState < 2) end(); }, 8000);
+      v.addEventListener("playing", function () { clearTimeout(stall); }, { once: true });
+      setTimeout(end, 45000);
+      var p = v.play();
+      if (p && p.catch) p.catch(end);
+    })();
+  </script>
+
   <div class="sub7-window">
     <!-- TOP TITLE BAR -->
     <div class="sub7-titlebar">
       <div class="win-glyphs">
         <span>&raquo;</span>
-        <span id="titleVersionBadge">[v.2.17.1]</span>
+        <span id="titleVersionBadge">[v.2.18.0]</span>
       </div>
       <div id="titleCenterText">H@N</div>
       <div class="win-glyphs">
@@ -930,7 +989,7 @@
           <div><strong>NODE:</strong> HACKATNIGHT_HQ</div>
           <div><strong>LOC:</strong> H@N_HQ_FL</div>
           <div><strong>OP:</strong> gr33n</div>
-          <div><strong>BUILD:</strong> <span id="sideVer">v.2.17.1</span></div>
+          <div><strong>BUILD:</strong> <span id="sideVer">v.2.18.0</span></div>
         </div>
       </aside>
 
@@ -1283,7 +1342,7 @@
     <!-- SPLIT BOTTOM STATUS BAR -->
     <div class="sub7-statusbar">
       <div class="status-pill" id="statusPill">- online -</div>
-      <div class="status-msg" id="statusMsg">ready for action. [v.2.17.1]</div>
+      <div class="status-msg" id="statusMsg">ready for action. [v.2.18.0]</div>
     </div>
     <!-- DATA CREDITS (smallest text, very bottom of the page) -->
     <div class="data-credits">
@@ -1316,7 +1375,7 @@
        01 // SITE_CONFIG — GLOBAL VERSION, BACKEND URL & OPERATOR SETTINGS
        ========================================================================= */
     const SITE_CONFIG = {
-      APP_VERSION: "v.2.17.1",
+      APP_VERSION: "v.2.18.0",
       BACKEND_URL: "https://script.google.com/macros/s/AKfycbwjIa-86sZJdIEaH2B33IJAq5C1fv8k55KLur_NLZ_jZIIyMSHSWklse0K5P4blisuG/exec",
       PUBLIC_USER: "hackatnight",
       HQ: { lat: 27.8, lon: -81.7, label: "HQ // H@N_HQ_FL" }
@@ -1381,6 +1440,7 @@
 
     // Used strictly after a successful Sheet fetch to auto-sync any new version tags into the Changelog tab
     const LOCAL_RELEASES_MANIFEST = [
+      { Date: "2026-12-26", Version: "v.2.18.0", Project: "H@N UI", Summary: "Boot screen: a short cinematic intro (an eagle owl steals a server from the H@N data center) plays once per visit, muted, with sound and skip buttons; skipped for reduced-motion and data-saver browsers. Add ?boot=1 to the address to replay it.", Tag: "🟢 FEAT" },
       { Date: "2026-11-14", Version: "v.2.17.1", Project: "H@N Core", Summary: "Triage control center in the Bug_Triage sheet tab: edit, add (IDs fill in), hide or remove (archived) issues; show/hide the board, pause new reports, board note, item limit. Chat_Log gets a Remove checkbox too.", Tag: "🟢 FEAT" },
       { Date: "2026-11-14", Version: "v.2.17.0", Project: "H@N Core", Summary: "Chat control center in the Chat_Log sheet tab: edit, hide or delete messages and the live chat updates; pinned MOD message (on/off checkbox); open/close chat; slow mode; banned names; post as MOD.", Tag: "🟢 FEAT" },
       { Date: "2026-11-14", Version: "v.2.16.2", Project: "H@N Core", Summary: "Fixed the chat room not filling the page when you return already logged in.", Tag: "🟠 FIX" },
