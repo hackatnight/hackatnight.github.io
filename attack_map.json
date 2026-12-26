@@ -1,6 +1,6 @@
 {
   "dshield": {
-    "fetched": "2026-12-26T17:36:45Z",
+    "fetched": "2026-12-26T20:36:22Z",
     "networks": [
       {
         "network": "156.225.1.0/24",
@@ -262,7 +262,7 @@
   },
   "cloudflare": {
     "enabled": true,
-    "fetched": "2026-12-26T17:36:45Z",
+    "fetched": "2026-12-26T20:36:22Z",
     "window": "24h",
     "attribution": "Cloudflare Radar, https://radar.cloudflare.com",
     "layer3": [
@@ -271,175 +271,175 @@
         "originName": "United States",
         "target": "US",
         "targetName": "United States",
-        "value": 3.067
-      },
-      {
-        "origin": "US",
-        "originName": "United States",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 2.929
-      },
-      {
-        "origin": "BR",
-        "originName": "Brazil",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 2.91
-      },
-      {
-        "origin": "BR",
-        "originName": "Brazil",
-        "target": "US",
-        "targetName": "United States",
-        "value": 2.361
+        "value": 5.317
       },
       {
         "origin": "US",
         "originName": "United States",
         "target": "TW",
         "targetName": "Taiwan",
-        "value": 1.394
+        "value": 4.903
       },
       {
-        "origin": "FR",
-        "originName": "France",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 1.353
+        "origin": "BR",
+        "originName": "Brazil",
+        "target": "US",
+        "targetName": "United States",
+        "value": 4.078
       },
       {
-        "origin": "AR",
-        "originName": "Argentina",
+        "origin": "US",
+        "originName": "United States",
         "target": "HK",
         "targetName": "Hong Kong",
-        "value": 1.344
+        "value": 3.197
       },
       {
-        "origin": "HK",
-        "originName": "Hong Kong",
+        "origin": "BR",
+        "originName": "Brazil",
         "target": "HK",
         "targetName": "Hong Kong",
-        "value": 1.259
+        "value": 2.93
+      },
+      {
+        "origin": "TW",
+        "originName": "Taiwan",
+        "target": "TW",
+        "targetName": "Taiwan",
+        "value": 1.861
       },
       {
         "origin": "BD",
         "originName": "Bangladesh",
         "target": "US",
         "targetName": "United States",
-        "value": 1.203
-      },
-      {
-        "origin": "SE",
-        "originName": "Sweden",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 1.161
-      },
-      {
-        "origin": "TH",
-        "originName": "Thailand",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 1.076
+        "value": 1.797
       },
       {
         "origin": "FR",
         "originName": "France",
         "target": "US",
         "targetName": "United States",
-        "value": 0.959
+        "value": 1.55
       },
       {
-        "origin": "TW",
-        "originName": "Taiwan",
+        "origin": "AR",
+        "originName": "Argentina",
         "target": "HK",
         "targetName": "Hong Kong",
-        "value": 0.889
+        "value": 1.268
       },
       {
-        "origin": "SG",
-        "originName": "Singapore",
+        "origin": "SE",
+        "originName": "Sweden",
         "target": "HK",
         "targetName": "Hong Kong",
-        "value": 0.802
+        "value": 1.185
       },
       {
-        "origin": "CL",
-        "originName": "Chile",
+        "origin": "FR",
+        "originName": "France",
         "target": "HK",
         "targetName": "Hong Kong",
-        "value": 0.739
+        "value": 1.14
       },
       {
         "origin": "AR",
         "originName": "Argentina",
         "target": "US",
         "targetName": "United States",
-        "value": 0.706
+        "value": 1.135
+      },
+      {
+        "origin": "HK",
+        "originName": "Hong Kong",
+        "target": "HK",
+        "targetName": "Hong Kong",
+        "value": 1.073
       },
       {
         "origin": "SG",
         "originName": "Singapore",
         "target": "US",
         "targetName": "United States",
-        "value": 0.699
-      },
-      {
-        "origin": "DE",
-        "originName": "Germany",
-        "target": "US",
-        "targetName": "United States",
-        "value": 0.694
-      },
-      {
-        "origin": "MX",
-        "originName": "Mexico",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 0.645
-      },
-      {
-        "origin": "RO",
-        "originName": "Romania",
-        "target": "US",
-        "targetName": "United States",
-        "value": 0.611
-      },
-      {
-        "origin": "IN",
-        "originName": "India",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 0.603
-      },
-      {
-        "origin": "IN",
-        "originName": "India",
-        "target": "US",
-        "targetName": "United States",
-        "value": 0.594
+        "value": 1.061
       },
       {
         "origin": "HK",
         "originName": "Hong Kong",
         "target": "US",
         "targetName": "United States",
-        "value": 0.588
+        "value": 0.944
+      },
+      {
+        "origin": "GB",
+        "originName": "United Kingdom",
+        "target": "TW",
+        "targetName": "Taiwan",
+        "value": 0.934
+      },
+      {
+        "origin": "IN",
+        "originName": "India",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.933
+      },
+      {
+        "origin": "TH",
+        "originName": "Thailand",
+        "target": "HK",
+        "targetName": "Hong Kong",
+        "value": 0.921
+      },
+      {
+        "origin": "TW",
+        "originName": "Taiwan",
+        "target": "HK",
+        "targetName": "Hong Kong",
+        "value": 0.878
+      },
+      {
+        "origin": "DE",
+        "originName": "Germany",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.877
       },
       {
         "origin": "UA",
         "originName": "Ukraine",
         "target": "US",
         "targetName": "United States",
-        "value": 0.555
+        "value": 0.843
       },
       {
         "origin": "MX",
         "originName": "Mexico",
         "target": "US",
         "targetName": "United States",
-        "value": 0.508
+        "value": 0.809
+      },
+      {
+        "origin": "RO",
+        "originName": "Romania",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.806
+      },
+      {
+        "origin": "ES",
+        "originName": "Spain",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.798
+      },
+      {
+        "origin": "CL",
+        "originName": "Chile",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.774
       }
     ],
     "layer7": [
@@ -448,133 +448,140 @@
         "originName": "Nigeria",
         "target": "GB",
         "targetName": "United Kingdom",
-        "value": 17.511
+        "value": 18.067
       },
       {
         "origin": "CN",
         "originName": "China",
         "target": "US",
         "targetName": "United States",
-        "value": 11.076
+        "value": 11.22
       },
       {
         "origin": "US",
         "originName": "United States",
         "target": "US",
         "targetName": "United States",
-        "value": 7.535
+        "value": 7.484
       },
       {
         "origin": "NL",
         "originName": "Netherlands",
         "target": "US",
         "targetName": "United States",
-        "value": 4.557
+        "value": 4.337
       },
       {
         "origin": "US",
         "originName": "United States",
         "target": "CA",
         "targetName": "Canada",
-        "value": 3.531
+        "value": 3.631
       },
       {
         "origin": "DE",
         "originName": "Germany",
         "target": "US",
         "targetName": "United States",
-        "value": 3.372
+        "value": 3.261
       },
       {
         "origin": "FR",
         "originName": "France",
         "target": "US",
         "targetName": "United States",
-        "value": 3.015
-      },
-      {
-        "origin": "NL",
-        "originName": "Netherlands",
-        "target": "CY",
-        "targetName": "Cyprus",
-        "value": 2.42
+        "value": 2.949
       },
       {
         "origin": "GH",
         "originName": "Ghana",
         "target": "GB",
         "targetName": "United Kingdom",
-        "value": 2.312
+        "value": 2.316
       },
       {
         "origin": "NL",
         "originName": "Netherlands",
-        "target": "CA",
-        "targetName": "Canada",
-        "value": 1.366
+        "target": "CY",
+        "targetName": "Cyprus",
+        "value": 2.105
       },
       {
         "origin": "ID",
         "originName": "Indonesia",
         "target": "US",
         "targetName": "United States",
-        "value": 1.348
+        "value": 1.696
+      },
+      {
+        "origin": "NL",
+        "originName": "Netherlands",
+        "target": "CA",
+        "targetName": "Canada",
+        "value": 1.363
       },
       {
         "origin": "BE",
         "originName": "Belgium",
         "target": "CA",
         "targetName": "Canada",
-        "value": 1.216
+        "value": 1.29
       },
       {
         "origin": "SG",
         "originName": "Singapore",
         "target": "IL",
         "targetName": "Israel",
-        "value": 1.105
+        "value": 1.022
       },
       {
         "origin": "SG",
         "originName": "Singapore",
         "target": "US",
         "targetName": "United States",
-        "value": 1.055
+        "value": 0.911
       },
       {
         "origin": "NL",
         "originName": "Netherlands",
         "target": "IL",
         "targetName": "Israel",
-        "value": 0.902
-      },
-      {
-        "origin": "SG",
-        "originName": "Singapore",
-        "target": "CA",
-        "targetName": "Canada",
-        "value": 0.835
+        "value": 0.879
       },
       {
         "origin": "PL",
         "originName": "Poland",
         "target": "US",
         "targetName": "United States",
-        "value": 0.801
+        "value": 0.819
+      },
+      {
+        "origin": "SG",
+        "originName": "Singapore",
+        "target": "CA",
+        "targetName": "Canada",
+        "value": 0.818
       },
       {
         "origin": "RU",
         "originName": "Russian Federation",
         "target": "CN",
         "targetName": "China",
-        "value": 0.764
+        "value": 0.758
       },
       {
         "origin": "CN",
         "originName": "China",
         "target": "MX",
         "targetName": "Mexico",
-        "value": 0.7
+        "value": 0.726
+      },
+      {
+        "origin": "BR",
+        "originName": "Brazil",
+        "target": "US",
+        "targetName": "United States",
+        "value": 0.724
       },
       {
         "origin": "CN",
@@ -584,32 +591,25 @@
         "value": 0.693
       },
       {
-        "origin": "BR",
-        "originName": "Brazil",
-        "target": "US",
-        "targetName": "United States",
-        "value": 0.668
-      },
-      {
         "origin": "US",
         "originName": "United States",
         "target": "CY",
         "targetName": "Cyprus",
-        "value": 0.641
-      },
-      {
-        "origin": "US",
-        "originName": "United States",
-        "target": "HK",
-        "targetName": "Hong Kong",
-        "value": 0.636
+        "value": 0.686
       },
       {
         "origin": "GB",
         "originName": "United Kingdom",
         "target": "US",
         "targetName": "United States",
-        "value": 0.584
+        "value": 0.571
+      },
+      {
+        "origin": "US",
+        "originName": "United States",
+        "target": "HK",
+        "targetName": "Hong Kong",
+        "value": 0.544
       },
       {
         "origin": "TZ",
@@ -623,54 +623,54 @@
       {
         "asn": "8075",
         "name": "Microsoft Corporation",
-        "value": 4.032
-      },
-      {
-        "asn": "16509",
-        "name": "Amazon.com, Inc.",
-        "value": 2.561
+        "value": 4.22
       },
       {
         "asn": "396982",
         "name": "Google LLC",
-        "value": 2.383
+        "value": 2.508
+      },
+      {
+        "asn": "16509",
+        "name": "Amazon.com, Inc.",
+        "value": 2.483
       },
       {
         "asn": "45102",
         "name": "Alibaba (US) Technology Co., Ltd.",
-        "value": 2.139
+        "value": 2.169
       },
       {
         "asn": "399073",
         "name": "BUNNY TECHNOLOGY LLC",
-        "value": 2.089
-      },
-      {
-        "asn": "48090",
-        "name": "TECHOFF SRV LIMITED",
-        "value": 1.786
+        "value": 2.019
       },
       {
         "asn": "16276",
         "name": "OVH SAS",
-        "value": 1.766
-      },
-      {
-        "asn": "4134",
-        "name": "CHINANET BACKBONE",
-        "value": 1.692
+        "value": 1.787
       },
       {
         "asn": "29465",
         "name": "MTN NIGERIA Communication limited",
-        "value": 1.662
+        "value": 1.755
+      },
+      {
+        "asn": "48090",
+        "name": "TECHOFF SRV LIMITED",
+        "value": 1.751
+      },
+      {
+        "asn": "4134",
+        "name": "CHINANET BACKBONE",
+        "value": 1.689
       },
       {
         "asn": "14618",
         "name": "Amazon.com, Inc.",
-        "value": 1.6
+        "value": 1.602
       }
     ]
   },
-  "updated": "2026-12-26T17:36:47Z"
+  "updated": "2026-12-26T20:36:25Z"
 }
