@@ -910,7 +910,7 @@
       if (!force && (seen || reduce || save || !v.canPlayType || !v.canPlayType("video/mp4"))) { el.remove(); return; }
       try { sessionStorage.setItem(KEY, "1"); } catch (_) {}
       var small = Math.min(screen.width, screen.height) < 600 || window.innerWidth < 700;
-      v.src = small ? "boot/owl_boot_480p.mp4" : "boot/owl_boot_720p.mp4";
+      v.src = (small ? "boot/owl_boot_480p.mp4" : "boot/owl_boot_720p.mp4") + "?v=2.18.3"; // cache-busted per release
       el.hidden = false;
       document.documentElement.classList.add("booting");
       var done = false;
@@ -944,7 +944,7 @@
     <div class="sub7-titlebar">
       <div class="win-glyphs">
         <span>&raquo;</span>
-        <span id="titleVersionBadge">[v.2.18.2]</span>
+        <span id="titleVersionBadge">[v.2.18.3]</span>
       </div>
       <div id="titleCenterText">H@N</div>
       <div class="win-glyphs">
@@ -989,7 +989,7 @@
           <div><strong>NODE:</strong> HACKATNIGHT_HQ</div>
           <div><strong>LOC:</strong> H@N_HQ_FL</div>
           <div><strong>OP:</strong> gr33n</div>
-          <div><strong>BUILD:</strong> <span id="sideVer">v.2.18.2</span></div>
+          <div><strong>BUILD:</strong> <span id="sideVer">v.2.18.3</span></div>
         </div>
       </aside>
 
@@ -1342,7 +1342,7 @@
     <!-- SPLIT BOTTOM STATUS BAR -->
     <div class="sub7-statusbar">
       <div class="status-pill" id="statusPill">- online -</div>
-      <div class="status-msg" id="statusMsg">ready for action. [v.2.18.2]</div>
+      <div class="status-msg" id="statusMsg">ready for action. [v.2.18.3]</div>
     </div>
     <!-- DATA CREDITS (smallest text, very bottom of the page) -->
     <div class="data-credits">
@@ -1375,7 +1375,7 @@
        01 // SITE_CONFIG — GLOBAL VERSION, BACKEND URL & OPERATOR SETTINGS
        ========================================================================= */
     const SITE_CONFIG = {
-      APP_VERSION: "v.2.18.2",
+      APP_VERSION: "v.2.18.3",
       BACKEND_URL: "https://script.google.com/macros/s/AKfycbwjIa-86sZJdIEaH2B33IJAq5C1fv8k55KLur_NLZ_jZIIyMSHSWklse0K5P4blisuG/exec",
       PUBLIC_USER: "hackatnight",
       HQ: { lat: 27.8, lon: -81.7, label: "HQ // H@N_HQ_FL" }
@@ -1440,6 +1440,7 @@
 
     // Used strictly after a successful Sheet fetch to auto-sync any new version tags into the Changelog tab
     const LOCAL_RELEASES_MANIFEST = [
+      { Date: "2026-12-26", Version: "v.2.18.3", Project: "H@N UI", Summary: "Boot intro page: watch or download the owl intro in 1080p, 720p or 480p on any device at hackatnight.com/boot/, with sound. The homepage boot clips are now cache-busted per release, so a browser never shows an older cut.", Tag: "🟢 FEAT" },
       { Date: "2026-12-26", Version: "v.2.18.2", Project: "H@N UI", Summary: "Boot screen re-shot as one continuous take: the room powers up, the owl flies in, lands on the server, rips it off the rack and comes straight through the lens. The owl is now generated in the scene, so no more spliced clips, stalls or cut-out halo.", Tag: "🔵 UPDATE" },
       { Date: "2026-12-26", Version: "v.2.18.1", Project: "H@N UI", Summary: "Boot screen clips re-encoded at a lower bitrate: a much smaller download, same length and sound.", Tag: "🔵 UPDATE" },
       { Date: "2026-12-26", Version: "v.2.18.0", Project: "H@N UI", Summary: "Boot screen: a short cinematic intro (an eagle owl steals a server from the H@N data center) plays once per visit, muted, with sound and skip buttons; skipped for reduced-motion and data-saver browsers. Add ?boot=1 to the address to replay it.", Tag: "🟢 FEAT" },
