@@ -262,7 +262,7 @@
   },
   "cloudflare": {
     "enabled": true,
-    "fetched": "2026-12-26T09:32:53Z",
+    "fetched": "2026-12-26T09:38:02Z",
     "window": "24h",
     "attribution": "Cloudflare Radar, https://radar.cloudflare.com",
     "layer3": [
@@ -672,5 +672,5 @@
       }
     ]
   },
-  "updated": "2026-12-26T09:32:56Z"
+  "updated": "2026-12-26T09:38:03Z"
 }
