@@ -50,9 +50,9 @@
 
     <div class="row">
       <span class="lbl">Download</span>
-      <a class="btn" href="owl_boot_1080p.mp4" download>1080p &middot; 41 MB</a>
-      <a class="btn" href="owl_boot_720p.mp4" download>720p &middot; 6.7 MB</a>
-      <a class="btn" href="owl_boot_480p.mp4" download>480p &middot; 3.7 MB</a>
+      <a class="btn" href="owl_boot_1080p.mp4" download>1080p &middot; 34 MB</a>
+      <a class="btn" href="owl_boot_720p.mp4" download>720p &middot; 5.7 MB</a>
+      <a class="btn" href="owl_boot_480p.mp4" download>480p &middot; 3.2 MB</a>
       <a class="btn" href="/?boot=1">Replay on the homepage &#9656;</a>
     </div>
 
@@ -67,7 +67,7 @@
       var wanted = /[?&]q=(1080p|720p|480p)/.exec(location.search);
       var start = wanted ? wanted[1] : (small ? "480p" : (window.innerWidth >= 1500 ? "1080p" : "720p"));
       // Each file is cache-busted per site release, so a browser never shows an older cut.
-      var VER = "?v=2.18.3";
+      var VER = "?v=2.18.4";
 
       function pick(q, keepTime) {
         var b = qs.filter(function (x) { return x.getAttribute("data-q") === q; })[0];
