@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:53:34Z",
+  "updated": "2026-12-29T19:28:14Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,173 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-52728",
+      "source": "KEV",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "date": "2026-12-29",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-161211",
+      "source": "KEV",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "date": "2026-12-29",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user r",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-149358",
+      "source": "KEV",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "date": "2026-12-29",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose sup",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2020-15175",
+      "source": "KEV",
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "date": "2026-12-29",
+      "due": "2027-01-01",
+      "severity": "EXPLOITED",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing s",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "AV26-1307",
+      "source": "CCCS",
+      "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-29",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1307 Date: December 29, 2026 As of December 25, 2026, Hitachi is affected by a vulnerability in the following product: HA Monitor Option Prior to 4.2.6 Prior to 3.2.6 The Cyber Centre encourages users and administrators to review the provided web links and app",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1306",
+      "source": "CCCS",
+      "title": "Dell security advisory (AV26-1306)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-29",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1305",
+      "source": "CCCS",
+      "title": "PaperCut security advisory (AV26-1305)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-29",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre enco",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1304",
+      "source": "CCCS",
+      "title": "IBM security advisory (AV26-1304)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-29",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1304 Date: December 29, 2026 As of December 23, 2026, IBM is affected by vulnerabilities in the following product: IBM Cloud Pak for Data System (CPDS) Prior to or equal to 2.0.2.1-IF4 The Cyber Centre encourages users and administrators to review the provided",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1289",
+      "source": "CCCS",
+      "title": "SonicWall security advisory (AV26-1289) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-29",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 Updated: December 29, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) Update 1 On December 28, 2026, Cybers",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-155261",
       "source": "KEV",
@@ -318,44 +485,6 @@
       }
     },
     {
-      "id": "AV26-1298",
-      "source": "CCCS",
-      "title": "HPE security advisory (AV26-1298)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-23",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1298 Date: December 23, 2026 As of December 18, 2026, Hewlett Packard Enterprise (HPE) is affected by a vulnerability in the following product: HPE Integrated Lights-Out Prior to or equal to 1.25.02 Prior to or equal to 1.79 Prior to or equal to 3.22 The Cyber",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1297",
-      "source": "CCCS",
-      "title": "TeamViewer security advisory (AV26-1297)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-23",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1297 Date: December 23, 2026 As of December 22, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Host (Linux) Prior to 15.85.6 Prior t",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "CVE-2026-145459",
       "source": "KEV",
       "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
@@ -391,63 +520,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "AV26-1296",
-      "source": "CCCS",
-      "title": "Webmin security advisory (AV26-1296)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-22",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1296 Date: December 22, 2026 As of December 21, 2026, webmin is affected by a vulnerability in the following products: webmin Prior to or equal to 2.680 Usermin Prior to or equal to 2.580 The Cyber Centre encourages users and administrators to review the provi",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1294",
-      "source": "CCCS",
-      "title": "Apple security advisory (AV26-1294) - Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-22",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1285",
-      "source": "CCCS",
-      "title": "ServiceNow security advisory (AV26-1285) – Update 1",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-22",
-      "severity": "EXPLOITED",
-      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 Updated: December 22, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
@@ -523,82 +595,6 @@
       "severity": "EXPLOITED",
       "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful ",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-155111",
-      "source": "KEV",
-      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-152079",
-      "source": "KEV",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "date": "2026-12-18",
-      "due": "2027-01-01",
-      "severity": "EXPLOITED",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-152070",
-      "source": "KEV",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "date": "2026-12-18",
-      "due": "2027-01-01",
-      "severity": "EXPLOITED",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-146888",
-      "source": "KEV",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
       "geo": {
         "worldwide": true,
         "countries": [
@@ -1328,25 +1324,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
@@ -1366,13 +1343,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "date": "2026-12-02",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1404,13 +1381,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1430,6 +1407,25 @@
       "severity": "BLOG",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
