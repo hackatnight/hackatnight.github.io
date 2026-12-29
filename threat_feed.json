@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:17:26Z",
+  "updated": "2026-12-29T03:50:46Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,62 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-155261",
+      "source": "KEV",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "date": "2026-12-28",
+      "due": "2026-12-31",
+      "severity": "EXPLOITED",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-152654",
+      "source": "KEV",
+      "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "date": "2026-12-28",
+      "due": "2026-12-31",
+      "severity": "EXPLOITED",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-139968",
+      "source": "KEV",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "date": "2026-12-28",
+      "due": "2026-12-31",
+      "severity": "EXPLOITED",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
     {
       "id": "AV26-1303",
       "source": "CCCS",
@@ -543,66 +599,6 @@
       "severity": "EXPLOITED",
       "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-146879",
-      "source": "KEV",
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-146868",
-      "source": "KEV",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to i",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-146859",
-      "source": "KEV",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper h",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
       "geo": {
         "worldwide": true,
         "countries": [
