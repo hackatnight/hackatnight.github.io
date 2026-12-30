@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:41:58Z",
+  "updated": "2026-12-30T21:45:31Z",
   "sources": [
     {
       "id": "KEV",
@@ -53,6 +53,25 @@
   ],
   "items": [
     {
+      "id": "AV26-1309",
+      "source": "CCCS",
+      "title": "Ubiquiti security advisory (AV26-1309)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "ADVISORY",
+      "summary": "Serial Number: AV26-1309 Date: December 30, 2026 As of December 30, 2026, Ubiquiti is affected by vulnerabilities in the following products: Cloud Gateways Prior to 6.1.13 Cloud Keys Prior to 6.1.13 Dream Machines Prior to 6.1.13 Dream Routers Prior to 6.1.13 Dream Wall Prior to ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
       "id": "AV26-1308",
       "source": "CCCS",
       "title": "Halo security advisory (AV26-1308)",
@@ -62,6 +81,63 @@
       "severity": "EXPLOITED",
       "summary": "Serial number: AV26-1308 Date: December 30, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. The Cyber Centre encourages users and ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1305",
+      "source": "CCCS",
+      "title": "PaperCut security advisory (AV26-1305) - Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1305 Date: December 29, 2026 Update: December 30, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1293",
+      "source": "CCCS",
+      "title": "Trellix security advisory (AV26-1293) - Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Serial Number: AV26-1293 Date: December 22, 2026 Updated: December 30, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnera",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "AV26-1279",
+      "source": "CCCS",
+      "title": "VMware security advisory (AV26-1279) – Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1279 Date: December 17, 2026 Updated: December 30, 2026 As of December 17, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation Prior to ESXi-9.1.2.0-25946735 VMware vSphere Foundation Prior to ESXi-9.1.2.0-25946735 VM",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -172,25 +248,6 @@
       "severity": "ADVISORY",
       "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any",
       "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1305",
-      "source": "CCCS",
-      "title": "PaperCut security advisory (AV26-1305)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-29",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre enco",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -314,25 +371,6 @@
       }
     },
     {
-      "id": "AV26-1302",
-      "source": "CCCS",
-      "title": "Tanium security advisory (AV26-1302)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-24",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1302 Date: December 24, 2026 As of December 21, 2026, Tanium is affected by vulnerabilities in the following products: Cloud Workloads Prior to 1.0.791 Endpoint Configuration Toolset Solution Prior to 1.59.57 Prior to 1.71.25 Prior to 1.71.35 Prior to 1.83.17 ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
       "id": "ICSA-26-349-02",
       "source": "ICS",
       "title": "Mitsubishi Electric GX Works3",
@@ -444,44 +482,6 @@
         "countries": [],
         "regions": [],
         "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "AV26-1301",
-      "source": "CCCS",
-      "title": "MongoDB security advisory (AV26-1301)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-23",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1301 Date: December 23, 2026 As of December 22, 2026, MongoDB is affected by a vulnerability in the following product: Ops Manager Prior to or equal to 8.0.29 Prior to or equal to 9.0.3 The Cyber Centre encourages users and administrators to review the provide",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1300",
-      "source": "CCCS",
-      "title": "Adobe security advisory (AV26-1300)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-23",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1300 Date: December 23, 2026 As of December 22, 2026, Adobe is affected by a vulnerability in the following products: Adobe Experience Manager 6.5 Prior to or equal to Service Pack 26 Hotfix for GRANITE -77606 Adobe Experience Manager 6.5 LTS Prior to or equal",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
       }
     },
     {
