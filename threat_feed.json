@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:31:11Z",
+  "updated": "2026-12-30T15:41:58Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,25 @@
     }
   ],
   "items": [
+    {
+      "id": "AV26-1308",
+      "source": "CCCS",
+      "title": "Halo security advisory (AV26-1308)",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1308 Date: December 30, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. The Cyber Centre encourages users and ",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "CVE-2026-52728",
       "source": "KEV",
@@ -456,25 +475,6 @@
       "severity": "ADVISORY",
       "summary": "Serial Number: AV26-1300 Date: December 23, 2026 As of December 22, 2026, Adobe is affected by a vulnerability in the following products: Adobe Experience Manager 6.5 Prior to or equal to Service Pack 26 Hotfix for GRANITE -77606 Adobe Experience Manager 6.5 LTS Prior to or equal",
       "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1299",
-      "source": "CCCS",
-      "title": "PHP Group security advisory (AV26-1299)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-23",
-      "severity": "ADVISORY",
-      "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1324,25 +1324,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "BLOG",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
@@ -1362,13 +1343,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
-      "date": "2026-12-01",
-      "severity": "NEWS",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "date": "2026-12-02",
+      "severity": "BLOG",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1400,13 +1381,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "NCSC statement on recent post-quantum cryptography research",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
-      "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "date": "2026-12-01",
+      "severity": "NEWS",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1426,6 +1407,25 @@
       "severity": "BLOG",
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "vendor": "",
+      "product": "",
+      "date": "2026-11-24",
+      "severity": "BLOG",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "geo": {
         "worldwide": false,
         "countries": [
