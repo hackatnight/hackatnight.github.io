@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:45:31Z",
+  "updated": "2026-12-31T02:04:41Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,179 @@
     }
   ],
   "items": [
+    {
+      "id": "NCSC",
+      "source": "NCSC",
+      "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-30",
+      "severity": "NEWS",
+      "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+      "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "GB"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
+    {
+      "id": "CVE-2026-94182",
+      "source": "KEV",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "AU"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-160619",
+      "source": "KEV",
+      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "AU"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-160618",
+      "source": "KEV",
+      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "date": "2026-12-30",
+      "due": "2027-01-13",
+      "severity": "EXPLOITED",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "AU"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-160616",
+      "source": "KEV",
+      "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "date": "2026-12-30",
+      "due": "2027-01-13",
+      "severity": "EXPLOITED",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "AU"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-149566",
+      "source": "KEV",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "geo": {
+        "worldwide": true,
+        "countries": [
+          "US"
+        ],
+        "regions": [],
+        "basis": "Vendor HQ"
+      }
+    },
+    {
+      "id": "CVE-2026-13403",
+      "source": "KEV",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vu",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-107105",
+      "source": "KEV",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrar",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "CVE-2026-107101",
+      "source": "KEV",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date": "2026-12-30",
+      "due": "2027-01-02",
+      "severity": "EXPLOITED",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can ",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
     {
       "id": "AV26-1309",
       "source": "CCCS",
@@ -394,60 +567,6 @@
       }
     },
     {
-      "id": "CVE-2026-156442",
-      "source": "KEV",
-      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "date": "2026-12-23",
-      "due": "2026-12-26",
-      "severity": "EXPLOITED",
-      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-156441",
-      "source": "KEV",
-      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "date": "2026-12-23",
-      "due": "2026-12-26",
-      "severity": "EXPLOITED",
-      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-144980",
-      "source": "KEV",
-      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "date": "2026-12-23",
-      "due": "2026-12-26",
-      "severity": "EXPLOITED",
-      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
       "id": "CVE-2026-142748",
       "source": "MSRC",
       "title": ".NET Framework Remote Code Execution Vulnerability",
@@ -464,62 +583,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ (products deployed worldwide)"
-      }
-    },
-    {
-      "id": "CVE-2026-125615",
-      "source": "KEV",
-      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "date": "2026-12-23",
-      "due": "2026-12-26",
-      "severity": "EXPLOITED",
-      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
-      }
-    },
-    {
-      "id": "CVE-2026-145459",
-      "source": "KEV",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "date": "2026-12-22",
-      "due": "2026-12-25",
-      "severity": "EXPLOITED",
-      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "US"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-138442",
-      "source": "KEV",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "date": "2026-12-22",
-      "due": "2026-12-25",
-      "severity": "EXPLOITED",
-      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
@@ -562,46 +625,6 @@
           "US"
         ],
         "basis": "Deployment areas"
-      }
-    },
-    {
-      "id": "CVE-2026-155117",
-      "source": "KEV",
-      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-155112",
-      "source": "KEV",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date": "2026-12-18",
-      "due": "2026-12-21",
-      "severity": "EXPLOITED",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful ",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "geo": {
-        "worldwide": true,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Vendor HQ"
       }
     },
     {
@@ -1324,25 +1347,6 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-02",
-      "severity": "NEWS",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "GB"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "NCSC",
-      "source": "NCSC",
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "vendor": "",
       "product": "",
@@ -1362,13 +1366,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "vendor": "",
       "product": "",
-      "date": "2026-12-01",
-      "severity": "BLOG",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "date": "2026-12-02",
+      "severity": "NEWS",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1400,13 +1404,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
       "vendor": "",
       "product": "",
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "severity": "BLOG",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -1419,13 +1423,13 @@
     {
       "id": "NCSC",
       "source": "NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
       "vendor": "",
       "product": "",
       "date": "2026-11-24",
       "severity": "BLOG",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "geo": {
         "worldwide": false,
         "countries": [
