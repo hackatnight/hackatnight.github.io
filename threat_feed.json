@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:38:55Z",
+  "updated": "2026-12-31T22:59:58Z",
   "sources": [
     {
       "id": "KEV",
@@ -52,6 +52,43 @@
     }
   ],
   "items": [
+    {
+      "id": "CVE-2026-160777",
+      "source": "KEV",
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "date": "2026-12-31",
+      "due": "2027-01-03",
+      "severity": "EXPLOITED",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as t",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "geo": {
+        "worldwide": true,
+        "countries": [],
+        "regions": [],
+        "basis": "Global (vendor HQ unknown)"
+      }
+    },
+    {
+      "id": "AV26-1308",
+      "source": "CCCS",
+      "title": "Halo security advisory (AV26-1308) - Update 1",
+      "vendor": "",
+      "product": "",
+      "date": "2026-12-31",
+      "severity": "EXPLOITED",
+      "summary": "Serial number: AV26-1308 Date: December 30, 2026 Updated: December 31, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. Update 1 On",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "geo": {
+        "worldwide": false,
+        "countries": [
+          "CA"
+        ],
+        "regions": [],
+        "basis": "Issuing agency's advisory area"
+      }
+    },
     {
       "id": "NCSC",
       "source": "NCSC",
@@ -235,25 +272,6 @@
       "severity": "ADVISORY",
       "summary": "Serial Number: AV26-1309 Date: December 30, 2026 As of December 30, 2026, Ubiquiti is affected by vulnerabilities in the following products: Cloud Gateways Prior to 6.1.13 Cloud Keys Prior to 6.1.13 Dream Machines Prior to 6.1.13 Dream Routers Prior to 6.1.13 Dream Wall Prior to ",
       "url": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
-      "geo": {
-        "worldwide": false,
-        "countries": [
-          "CA"
-        ],
-        "regions": [],
-        "basis": "Issuing agency's advisory area"
-      }
-    },
-    {
-      "id": "AV26-1308",
-      "source": "CCCS",
-      "title": "Halo security advisory (AV26-1308)",
-      "vendor": "",
-      "product": "",
-      "date": "2026-12-30",
-      "severity": "EXPLOITED",
-      "summary": "Serial number: AV26-1308 Date: December 30, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. The Cyber Centre encourages users and ",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
       "geo": {
         "worldwide": false,
         "countries": [
@@ -504,24 +522,6 @@
         ],
         "regions": [],
         "basis": "Vendor HQ"
-      }
-    },
-    {
-      "id": "CVE-2026-139968",
-      "source": "KEV",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "date": "2026-12-28",
-      "due": "2026-12-31",
-      "severity": "EXPLOITED",
-      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-      "geo": {
-        "worldwide": true,
-        "countries": [],
-        "regions": [],
-        "basis": "Global (vendor HQ unknown)"
       }
     },
     {
